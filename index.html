@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AM Construction | Building, Solar, Wind &amp; Urban Development</title>
-  <meta name="description" content="AM Construction builds commercial and residential buildings, installs solar and wind energy systems, carries out excavation works and delivers urban development. A division of AM International Group.">
+  <title>AM Construction | Building, Solar, Wind, Excavation &amp; Petroleum</title>
+  <meta name="description" content="AM Construction builds commercial and residential buildings, installs solar and wind energy systems, carries out excavation and infrastructure works, delivers urban development and provides Somalia petroleum exploration liaison.">
   <link rel="canonical" href="https://construction.am-internationalgroup.com/">
   <meta name="theme-color" content="#0e0e10">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AM Construction">
-  <meta property="og:title" content="AM Construction | Building, Solar, Wind &amp; Urban Development">
-  <meta property="og:description" content="Commercial and residential buildings, solar and wind energy, excavation works and urban development — delivered by AM Construction.">
+  <meta property="og:title" content="AM Construction | Building, Solar, Wind, Excavation &amp; Petroleum">
+  <meta property="og:description" content="Buildings, solar and wind energy, excavation and infrastructure, petroleum exploration — delivered by AM Construction.">
   <meta property="og:url" content="https://construction.am-internationalgroup.com/">
   <meta property="og:image" content="https://construction.am-internationalgroup.com/assets/images/construction-og.jpg">
   <meta property="og:image:width" content="1200">
@@ -19,8 +19,8 @@
   <meta property="og:image:alt" content="AM Construction logo beside a building site at dusk">
   <meta property="og:locale" content="en_GB">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="AM Construction | Building, Solar, Wind &amp; Urban Development">
-  <meta name="twitter:description" content="Commercial and residential buildings, solar and wind energy, excavation and urban development.">
+  <meta name="twitter:title" content="AM Construction | Building, Solar, Wind, Excavation &amp; Petroleum">
+  <meta name="twitter:description" content="Buildings, renewables, excavation, infrastructure and petroleum exploration.">
   <meta name="twitter:image" content="https://construction.am-internationalgroup.com/assets/images/construction-og.jpg">
 
   <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -36,6 +36,35 @@
   <script>document.documentElement.classList.add('js');</script>
   <script src="script.js" defer></script>
 
+  <style>
+    /* ============ 4-CARD SERVICE GRID (2×2) ============ */
+    @media (min-width: 1025px) {
+      .service-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    /* Stagger reveal for 4 cards */
+    .service-grid [data-reveal]:nth-child(1) { transition-delay: 0s; }
+    .service-grid [data-reveal]:nth-child(2) { transition-delay: 0.08s; }
+    .service-grid [data-reveal]:nth-child(3) { transition-delay: 0.16s; }
+    .service-grid [data-reveal]:nth-child(4) { transition-delay: 0.24s; }
+
+    /* Whole card clickable — the .service-foot link's ::before stretches over the card */
+    .service { position: relative; }
+    .service-foot .text-link::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+    }
+
+    /* Compress nav gap at tighter desktop widths to fit the extra subpage links */
+    @media (min-width: 1025px) and (max-width: 1280px) {
+      .nav-list { gap: 0.9rem; }
+      .nav-link { font-size: 0.72rem; letter-spacing: 0.12em; }
+    }
+  </style>
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -43,7 +72,7 @@
     "name": "AM Construction",
     "url": "https://construction.am-internationalgroup.com/",
     "logo": "https://construction.am-internationalgroup.com/assets/am-construction.webp",
-    "description": "AM Construction delivers commercial and residential buildings, solar and wind energy installations, excavation works and urban development.",
+    "description": "AM Construction delivers commercial and residential buildings, solar and wind energy installations, excavation and infrastructure works, urban development and Somalia petroleum exploration liaison.",
     "email": "info@am-internationalgroup.com",
     "telephone": "+44 7943 146345",
     "address": {
@@ -59,12 +88,10 @@
       "url": "https://am-internationalgroup.com/"
     },
     "makesOffer": [
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial & Residential Construction" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Solar Panel Installation" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Wind Turbine Installation" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Green Energy Plan — Somalia" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Urban Development" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Excavation & Groundworks" } }
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial & Residential Buildings", "url": "https://construction.am-internationalgroup.com/buildings" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Solar & Wind Energy", "url": "https://construction.am-internationalgroup.com/renewable-energy" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Excavation & Infrastructure", "url": "https://construction.am-internationalgroup.com/excavation-infrastructure" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Petroleum — Somalia Exploration & Government Liaison", "url": "https://construction.am-internationalgroup.com/petroleum" } }
     ]
   }
   </script>
@@ -94,9 +121,10 @@
         <ul class="nav-list">
           <li><a class="nav-link" href="#home" data-section="home">Home</a></li>
           <li><a class="nav-link" href="#about" data-section="about">About</a></li>
-          <li><a class="nav-link" href="#services" data-section="services">Services</a></li>
-          <li><a class="nav-link" href="#green-energy" data-section="green-energy">Green Energy</a></li>
-          <li><a class="nav-link" href="#team" data-section="team">Our People</a></li>
+          <li><a class="nav-link" href="/buildings">Buildings</a></li>
+          <li><a class="nav-link" href="/renewable-energy" aria-label="Renewable Energy">Energy</a></li>
+          <li><a class="nav-link" href="/excavation-infrastructure">Excavation</a></li>
+          <li><a class="nav-link" href="/petroleum">Petroleum</a></li>
           <li class="nav-cta">
             <a class="btn btn-outline btn-sm" href="#contact" data-section="contact">Request a Quote</a>
           </li>
@@ -153,8 +181,8 @@
     <!-- Sector band -->
     <div class="sector-band" aria-hidden="true">
       <div class="sector-track">
-        <span>Commercial Buildings</span><span>Residential Developments</span><span>Solar Panel Installation</span><span>Wind Turbine Installation</span><span>Green Energy Plans</span><span>Urban Development</span><span>Excavation</span><span>Groundworks</span>
-        <span>Commercial Buildings</span><span>Residential Developments</span><span>Solar Panel Installation</span><span>Wind Turbine Installation</span><span>Green Energy Plans</span><span>Urban Development</span><span>Excavation</span><span>Groundworks</span>
+        <span>Commercial Buildings</span><span>Residential Developments</span><span>Solar Panel Installation</span><span>Wind Turbine Installation</span><span>Green Energy Plans</span><span>Urban Development</span><span>Excavation</span><span>Groundworks</span><span>Petroleum Exploration</span><span>PSAs</span>
+        <span>Commercial Buildings</span><span>Residential Developments</span><span>Solar Panel Installation</span><span>Wind Turbine Installation</span><span>Green Energy Plans</span><span>Urban Development</span><span>Excavation</span><span>Groundworks</span><span>Petroleum Exploration</span><span>PSAs</span>
       </div>
     </div>
 
@@ -169,8 +197,8 @@
           </div>
           <div class="about-plate" aria-hidden="true">
             <span class="plate-label">Core services</span>
-            <span class="plate-number">05</span>
-            <span class="plate-label">Build &middot; Power &middot; Ground</span>
+            <span class="plate-number">04</span>
+            <span class="plate-label">Build &middot; Power &middot; Ground &middot; Oil</span>
           </div>
         </div>
 
@@ -182,10 +210,10 @@
           <p>Our project manager brings extensive experience from <strong>Skanska Sweden</strong>, one of the world's leading construction groups. That international standard is applied to every project we deliver &mdash; and our workforce is drawn from around the world, with a ready pool of Kenyan labourers available for rapid deployment.</p>
 
           <ul class="pillars" aria-label="What AM Construction does">
-            <li>Commercial</li>
-            <li>Residential</li>
+            <li>Buildings</li>
             <li>Renewables</li>
-            <li>Urban</li>
+            <li>Excavation</li>
+            <li>Petroleum</li>
             <li>Groundworks</li>
           </ul>
 
@@ -204,9 +232,9 @@
         <header class="section-head" data-reveal>
           <div>
             <p class="eyebrow"><span class="eyebrow-index">02</span> What We Do</p>
-            <h2 id="services-title" class="section-title">Three core services, <em>one contractor</em>.</h2>
+            <h2 id="services-title" class="section-title">Four core services, <em>one contractor</em>.</h2>
           </div>
-          <p class="section-intro">From breaking ground to handing over a finished, powered building, AM Construction covers the early works, the build and the energy. More detailed service pages are on the way.</p>
+          <p class="section-intro">From buildings to renewables, groundworks and petroleum &mdash; each of our four core services has its own dedicated page with full details, process and pricing.</p>
         </header>
 
         <div class="service-grid">
@@ -220,17 +248,17 @@
             </div>
             <div class="service-body">
               <span class="service-number">01</span>
-              <h3 class="service-name">Commercial &amp; Residential Construction</h3>
-              <p>We build commercial and residential buildings from first groundworks through to handover &mdash; new builds, extensions, refurbishments and fit-outs.</p>
+              <h3 class="service-name">Commercial &amp; Residential Buildings</h3>
+              <p>We build commercial and residential buildings from first groundworks through to handover &mdash; new builds, extensions, refurbishments and fit-outs, designed for hot climates.</p>
               <ul class="service-list">
                 <li>New commercial buildings and units</li>
                 <li>Residential developments and homes</li>
                 <li>Extensions, refurbishments and fit-outs</li>
-                <li>Structural works and building fabric</li>
-                <li>Project coordination and site management</li>
+                <li>Hot-climate building design</li>
+                <li>Skanska-trained project management</li>
               </ul>
               <div class="service-foot">
-                <a class="text-link" href="#contact">Discuss a build</a>
+                <a class="text-link" href="/buildings">Explore Buildings</a>
               </div>
             </div>
           </article>
@@ -251,12 +279,10 @@
                 <li>Commercial and industrial solar installations</li>
                 <li>Onshore wind turbine installations</li>
                 <li>Hybrid solar + wind systems</li>
-                <li>New-build renewable integration</li>
-                <li>Mounting, wiring and system commissioning</li>
-                <li>Green energy planning and consultancy</li>
+                <li>Battery storage &amp; commissioning</li>
               </ul>
               <div class="service-foot">
-                <a class="text-link" href="#contact">Request a renewable quote</a>
+                <a class="text-link" href="/renewable-energy">Explore Renewable Energy</a>
               </div>
             </div>
           </article>
@@ -270,17 +296,42 @@
             </div>
             <div class="service-body">
               <span class="service-number">03</span>
-              <h3 class="service-name">Excavation &amp; Groundworks</h3>
-              <p>We prepare sites for construction &mdash; clearing, digging, levelling and setting out the ground so the build that follows has a solid start.</p>
+              <h3 class="service-name">Excavation &amp; Infrastructure</h3>
+              <p>We prepare sites for construction and build roads, drainage, bridges and utilities &mdash; connecting East Africa with infrastructure that lasts.</p>
               <ul class="service-list">
                 <li>Site clearance and preparation</li>
-                <li>Excavation and earthworks</li>
-                <li>Foundations and footings</li>
-                <li>Trenches and ground reduction</li>
-                <li>Levelling, backfilling and reinstatement</li>
+                <li>Foundation and bulk excavation</li>
+                <li>Roads, bridges and culverts</li>
+                <li>Drainage and utility trenching</li>
+                <li>Experienced workforce across East Africa</li>
               </ul>
               <div class="service-foot">
-                <a class="text-link" href="#contact">Book a site visit</a>
+                <a class="text-link" href="/excavation-infrastructure">Explore Excavation &amp; Infrastructure</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- SERVICE 04 — PETROLEUM (NEW) -->
+          <article class="service" data-reveal>
+            <div class="service-media">
+              <img src="https://images.unsplash.com/photo-1727461553668-45322401f863?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                   width="900" height="563"
+                   loading="lazy" decoding="async"
+                   alt="Oil and gas exploration — Somalia offshore">
+            </div>
+            <div class="service-body">
+              <span class="service-number">04</span>
+              <h3 class="service-name">Petroleum — Somalia Exploration</h3>
+              <p>Direct access to Somalia's open offshore acreage, Production Sharing Agreements (PSAs), and full-cycle contract execution &mdash; backed by our direct ties to the government office in Somalia.</p>
+              <ul class="service-list">
+                <li>40+ open offshore blocks available</li>
+                <li>Production Sharing Agreements (PSAs)</li>
+                <li>Direct liaison with MOPMR and SPA</li>
+                <li>Block selection &amp; data room access</li>
+                <li>Full-cycle contract execution</li>
+              </ul>
+              <div class="service-foot">
+                <a class="text-link" href="/petroleum">Explore Petroleum</a>
               </div>
             </div>
           </article>
@@ -449,7 +500,7 @@
       <div class="container cta-inner">
         <div>
           <h2 id="cta-title">Have a site, a building or a roof in mind?</h2>
-          <p>From groundworks to green energy &mdash; tell us about the project and we will arrange a site visit at a time that suits you.</p>
+          <p>From groundworks to green energy to petroleum exploration &mdash; tell us about the project and we will arrange a site visit at a time that suits you.</p>
         </div>
         <a class="btn btn-silver" href="#contact">Request a Quote</a>
       </div>
@@ -519,13 +570,15 @@
               <div class="select-wrap">
                 <select id="f-subject" name="subject" required aria-describedby="f-subject-error">
                   <option value="">Select Enquiry Type</option>
-                  <option value="Commercial Construction">Commercial Construction</option>
-                  <option value="Residential Construction">Residential Construction</option>
+                  <option value="Commercial Buildings">Commercial Buildings</option>
+                  <option value="Residential Buildings">Residential Buildings</option>
                   <option value="Solar Panel Installation">Solar Panel Installation</option>
                   <option value="Wind Turbine Installation">Wind Turbine Installation</option>
                   <option value="Green Energy Plan (Somalia)">Green Energy Plan (Somalia)</option>
                   <option value="Urban Development">Urban Development</option>
                   <option value="Excavation &amp; Groundworks">Excavation &amp; Groundworks</option>
+                  <option value="Roads &amp; Infrastructure">Roads &amp; Infrastructure</option>
+                  <option value="Petroleum — Somalia Exploration">Petroleum — Somalia Exploration</option>
                   <option value="General Enquiry">General Enquiry</option>
                 </select>
               </div>
@@ -572,17 +625,18 @@
               <span class="brand-sub">Group</span>
             </span>
           </a>
-          <p>AM Construction builds commercial and residential buildings, installs solar and wind energy systems, carries out excavation works and delivers urban development. A division of AM International Group.</p>
+          <p>AM Construction builds commercial and residential buildings, installs solar and wind energy systems, carries out excavation and infrastructure works, delivers urban development and provides Somalia petroleum exploration liaison. A division of AM International Group.</p>
         </div>
 
         <div class="footer-col">
           <h3 class="footer-heading">Services</h3>
           <ul>
-            <li><a href="#services">Commercial &amp; Residential Construction</a></li>
-            <li><a href="#services">Solar &amp; Wind Energy</a></li>
+            <li><a href="/buildings">Commercial &amp; Residential Buildings</a></li>
+            <li><a href="/renewable-energy">Solar &amp; Wind Energy</a></li>
+            <li><a href="/excavation-infrastructure">Excavation &amp; Infrastructure</a></li>
+            <li><a href="/petroleum">Petroleum — Somalia Exploration</a></li>
             <li><a href="#green-energy">Green Energy Plan — Somalia</a></li>
             <li><a href="#green-energy">Urban Development</a></li>
-            <li><a href="#services">Excavation &amp; Groundworks</a></li>
             <li><a href="#team">Our People</a></li>
           </ul>
         </div>
@@ -612,7 +666,7 @@
       </div>
 
       <div class="footer-bottom">
-        <p>&copy; <span id="year">2025</span> AM International Group. All rights reserved.</p>
+        <p>&copy; <span id="year">2026</span> AM International Group. All rights reserved.</p>
         <div class="footer-legal">
           <a href="https://am-internationalgroup.com/privacy.html">Privacy Policy</a>
           <a href="https://am-internationalgroup.com/terms.html">Terms of Use</a>
