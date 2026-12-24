@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Somalia Oil &amp; Gas Exploration &amp; Government Liaison | AM Construction</title>
+  <meta name="description" content="Direct access to Somalia's open offshore acreage, Production Sharing Agreements (PSAs) and full-cycle contract execution — backed by direct ties to the government office in Somalia.">
+  <link rel="canonical" href="https://construction.am-internationalgroup.com/petroleum">
+  <meta name="theme-color" content="#0e0e10">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AM Construction">
+  <meta property="og:title" content="Somalia Oil &amp; Gas Exploration &amp; Government Liaison">
+  <meta property="og:description" content="Direct access to Somalia's open offshore acreage, PSAs, and full-cycle contract execution.">
+  <meta property="og:url" content="https://construction.am-internationalgroup.com/petroleum">
+  <meta property="og:image" content="https://construction.am-internationalgroup.com/construction-logo.webp">
+  <meta property="og:image:alt" content="AM Construction logo">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Somalia Oil &amp; Gas Exploration &amp; Government Liaison">
+  <meta name="twitter:description" content="Direct access to Somalia's open offshore acreage, PSAs, and full-cycle contract execution.">
+  <meta name="twitter:image" content="https://construction.am-internationalgroup.com/construction-logo.webp">
+
+  <link rel="icon" type="image/webp" href="/construction-logo.webp">
+  <link rel="apple-touch-icon" href="/construction-logo.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap">
+
+  <link rel="stylesheet" href="https://am-internationalgroup.com/style.css">
+
+  <style>
+    /* ============ PETROLEUM PAGE ============ */
+
+    .about-grid--flip {
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    }
+    .about-grid--flip .about-media { order: 2; }
+    .about-grid--flip .about-copy { order: 1; }
+
+    /* Capabilities list */
+    .cap-list {
+      margin: 1.5rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 1rem;
+    }
+    .cap-list li {
+      position: relative;
+      padding-left: 1.3rem;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+    .cap-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.6em;
+      width: 6px;
+      height: 6px;
+      background: var(--burgundy);
+      transform: rotate(45deg);
+    }
+    .cap-list strong { color: var(--silver-light); font-weight: 500; }
+
+    /* Province grid */
+    .provinces {
+      margin: 1.5rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+    }
+    .provinces li {
+      background: var(--graphite);
+      padding: 1.4rem 1.3rem;
+    }
+    .province-name {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      color: var(--silver-light);
+      line-height: 1.15;
+      margin-bottom: 0.3rem;
+    }
+    .provinces p {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    /* Blocks map */
+    .blocks-map {
+      margin: 2rem 0 0;
+      padding: 1rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+    }
+    .blocks-map img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--line);
+    }
+    .blocks-map figcaption {
+      margin-top: 0.9rem;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--text-dim);
+      letter-spacing: 0.04em;
+    }
+
+    /* Blocks grid */
+    .blocks-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      list-style: none;
+      margin: 1.5rem 0 0;
+      padding: 0;
+    }
+    .block {
+      background: var(--graphite);
+      padding: 1.4rem 1.2rem;
+      transition: background-color 0.4s var(--ease);
+    }
+    .block:hover { background: var(--graphite-2); }
+    .block-num {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      line-height: 1.1;
+      color: var(--silver-light);
+      margin-bottom: 0.4rem;
+    }
+    .block p {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.4;
+    }
+
+    /* Note strip */
+    .note-strip {
+      margin: 1.5rem 0 0;
+      padding: 1rem 1.3rem;
+      border-left: 2px solid var(--line-strong);
+      background: rgba(0, 0, 0, 0.22);
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+    .note-strip strong { color: var(--silver-light); font-weight: 500; }
+
+    /* Market validation — image + operators */
+    .market-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: clamp(2rem, 5vw, 4rem);
+      margin: 2.5rem 0 0;
+      align-items: start;
+    }
+    .market-media {
+      position: relative;
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      background: #000;
+      border: 1px solid var(--line);
+    }
+    .market-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .market-label {
+      position: absolute;
+      left: 1rem;
+      bottom: 1rem;
+      padding: 0.45rem 0.85rem;
+      font-family: var(--font-body);
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      background: var(--silver-metal);
+      color: #121214;
+      border-radius: 2px;
+    }
+
+    .operators-strip {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .operators-strip li {
+      background: var(--graphite);
+      padding: 1.4rem 1.5rem;
+    }
+    .operator-name {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      color: var(--silver-light);
+      margin-bottom: 0.35rem;
+      line-height: 1.1;
+    }
+    .operators-strip p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.5;
+    }
+    .operators-strip strong { color: var(--silver-light); font-weight: 500; }
+
+    /* 4-step process */
+    .step-list {
+      margin: 1.5rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      counter-reset: step;
+    }
+    .step-list li {
+      position: relative;
+      padding: 1.5rem 1.6rem 1.5rem 4.2rem;
+      background: var(--graphite);
+      counter-increment: step;
+      transition: background-color 0.4s var(--ease);
+    }
+    .step-list li:hover { background: var(--graphite-2); }
+    .step-list li::before {
+      content: counter(step, decimal-leading-zero);
+      position: absolute;
+      left: 1.6rem;
+      top: 1.4rem;
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      line-height: 1;
+      color: var(--burgundy);
+      filter: brightness(1.6);
+    }
+    .step-list h3 {
+      font-size: 1.15rem;
+      font-weight: 500;
+      color: var(--silver-light);
+      margin: 0 0 0.35rem;
+      line-height: 1.2;
+    }
+    .step-list p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Value cards */
+    .value-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .value-card {
+      padding: 1.8rem 1.6rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-left: 2px solid var(--burgundy);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .value-card:hover {
+      border-color: var(--line-strong);
+      border-left-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .value-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      line-height: 1.15;
+      margin: 0 0 0.6rem;
+      color: var(--silver-light);
+    }
+    .value-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Legal note in footer */
+    .legal-note {
+      max-width: 58rem;
+      margin: 0 0 0 0;
+      font-size: 0.85rem;
+      color: var(--text-dim);
+      line-height: 1.55;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .about-grid--flip { grid-template-columns: 1fr; }
+      .about-grid--flip .about-media,
+      .about-grid--flip .about-copy { order: initial; }
+      .blocks-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .provinces { grid-template-columns: 1fr; }
+      .market-grid { grid-template-columns: 1fr; }
+      .value-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 720px) {
+      .blocks-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+
+  <link rel="preload" as="image"
+        href="https://images.unsplash.com/photo-1578356058390-f58c575337a2?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+        fetchpriority="high">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="https://am-internationalgroup.com/script.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Somalia Oil & Gas Exploration & Government Liaison",
+    "serviceType": "Petroleum Exploration Liaison",
+    "url": "https://construction.am-internationalgroup.com/petroleum",
+    "description": "Direct access to Somalia's open offshore acreage, Production Sharing Agreements (PSAs), and full-cycle contract execution — backed by direct ties to the government office in Somalia.",
+    "provider": {
+      "@type": "Organization",
+      "name": "AM Construction",
+      "url": "https://construction.am-internationalgroup.com/",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "AM International Group",
+        "url": "https://am-internationalgroup.com/"
+      }
+    },
+    "areaServed": [
+      { "@type": "Country", "name": "Somalia" }
+    ]
+  }
+  </script>
+</head>
+<body class="has-hero petroleum-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="AM Construction — home">
+        <img class="brand-mark" src="/construction-logo.webp" width="720" height="851" alt="">
+        <span class="brand-text">
+          <span class="brand-name">AM Construction</span>
+          <span class="brand-sub">Group</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="visually-hidden">Open menu</span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="https://am-internationalgroup.com/" aria-label="AM International Group home">Home</a></li>
+          <li><a class="nav-link" href="/">Construction</a></li>
+          <li><a class="nav-link is-active" href="/petroleum" aria-current="page">Petroleum</a></li>
+          <li><a class="nav-link" href="#about" data-section="about">About</a></li>
+          <li><a class="nav-link" href="#contact" data-section="contact">Contact</a></li>
+          <li class="nav-cta">
+            <a class="btn btn-outline btn-sm" href="#contact">Request Block Briefing</a>
+          </li>
+        </ul>
+
+        <div class="nav-panel-footer">
+          <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+          <a href="tel:+447943146345">+44 7943 146345</a>
+        </div>
+      </nav>
+
+      <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1578356058390-f58c575337a2?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+             width="1600" height="900" alt="" fetchpriority="high">
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">AM Construction &middot; Petroleum Division</p>
+          <h1 id="hero-title" class="hero-title">
+            <span class="line">Somalia Oil &amp; Gas</span>
+            <span class="line line-accent">Exploration &amp;</span>
+            <span class="line">Government Liaison</span>
+          </h1>
+          <p class="hero-lead">Direct access to Somalia's open offshore acreage, Production Sharing Agreements (PSAs), and full-cycle contract execution &mdash; backed by our direct ties to the government office in Somalia.</p>
+          <div class="hero-actions">
+            <a class="btn btn-silver" href="#blocks">View Available Blocks</a>
+            <a class="btn btn-outline" href="#contact">Book a Confidential Consultation</a>
+          </div>
+        </div>
+
+        <figure class="hero-emblem">
+          <div class="emblem-frame">
+            <img src="/construction-logo.webp" width="720" height="851" alt="AM Construction logo">
+          </div>
+          <figcaption>Blocks &middot; PSAs &middot; Liaison</figcaption>
+        </figure>
+      </div>
+
+      <a class="hero-scroll" href="#about" aria-label="Scroll to About">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- Sector band -->
+    <div class="sector-band" aria-hidden="true">
+      <div class="sector-track">
+        <span>Offshore Blocks</span><span>Production Sharing Agreements</span><span>MOPMR</span><span>Somali Petroleum Authority</span><span>Juba-Lamu Basin</span><span>Coriole Basin</span><span>Obbia Basin</span><span>PSA Negotiation</span><span>Contract Ratification</span><span>Government Liaison</span>
+        <span>Offshore Blocks</span><span>Production Sharing Agreements</span><span>MOPMR</span><span>Somali Petroleum Authority</span><span>Juba-Lamu Basin</span><span>Coriole Basin</span><span>Obbia Basin</span><span>PSA Negotiation</span><span>Contract Ratification</span><span>Government Liaison</span>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1568347877321-f8935c7dc5a3?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="Petroleum operations and government liaison">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Direct access</span>
+            <span class="plate-number">01</span>
+            <span class="plate-label">Somalia government office</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">01</span> About &amp; Government-Backed Support</p>
+          <h2 id="about-title" class="section-title">A clear, compliant path from <em>interest</em> to <em>ratified contract</em>.</h2>
+          <p class="lead">We are directly tied with the government office of Somalia, giving international energy companies, investors, and consortiums a clear, compliant path from initial interest to signed and ratified contracts.</p>
+          <p>That relationship is our core advantage. Most advisory firms can make introductions &mdash; we provide direct, senior-level liaison with the Somali authorities, and we stay involved through every stage of the process until the contract is ratified and the work program begins.</p>
+
+          <ul class="cap-list">
+            <li><strong>Direct Liaison with Somali Authorities</strong> &mdash; Coordinating directly with the Ministry of Petroleum and Mineral Resources (MOPMR) and the Somali Petroleum Authority (SPA).</li>
+            <li><strong>End-to-End Contract Oversight</strong> &mdash; We see contracts all the way through: from bid preparation and PSA negotiation to ratification and work-program launch.</li>
+            <li><strong>Regulatory &amp; Compliance Guidance</strong> &mdash; Navigating Somalia's Petroleum Law, Petroleum Regulations 2025, EITI transparency commitments, and local-content requirements.</li>
+            <li><strong>In-Country Execution &amp; Logistics</strong> &mdash; Ground coordination, stakeholder alignment, and operational support inside Somalia.</li>
+          </ul>
+
+          <div class="about-contact">
+            <p class="about-contact-label">Speak with the petroleum team</p>
+            <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+            <a href="tel:+447943146345">+44 7943 146345</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BLOCKS ============ -->
+    <section class="section divisions" id="blocks" aria-labelledby="blocks-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">02</span> Somalia Blocks Available for Bids</p>
+          <h2 id="blocks-title" class="section-title">Open Offshore Blocks &amp; <em>Licensing Landscape</em>.</h2>
+          <p class="section-intro">Somalia offers one of East Africa's largest under-explored offshore frontiers, spanning three major geological provinces &mdash; and more than 40 blocks are available for bid or direct negotiation.</p>
+        </header>
+
+        <!-- Provinces -->
+        <ul class="provinces" data-reveal>
+          <li>
+            <span class="province-name">Juba-Lamu Basin</span>
+            <p>Southwest Somalia. The most mature of the three provinces, with proven petroleum systems and active licensing momentum.</p>
+          </li>
+          <li>
+            <span class="province-name">Coriole / Mogadishu Deep Basin</span>
+            <p>Central Somalia. A deep-water basin with strong hydrocarbon indicators and significant open acreage.</p>
+          </li>
+          <li>
+            <span class="province-name">Obbia Basin / Mid Somalia High</span>
+            <p>Northeast Somalia. Frontier acreage adjacent to established Puntland exploration activity.</p>
+          </li>
+        </ul>
+
+        <!-- Map -->
+        <figure class="blocks-map" data-reveal>
+          <img src="/assets/images/oil-map.webp"
+               width="1600" height="900" loading="lazy" decoding="async"
+               alt="Map of Somalia's open offshore petroleum blocks">
+          <figcaption>40+ offshore blocks available across three provinces &mdash; open acreage and direct-negotiation opportunity.</figcaption>
+        </figure>
+
+        <!-- Featured open blocks -->
+        <h3 class="region-head" style="margin: 2.5rem 0 1rem;">Featured Open Acreage / Bid-Round Blocks</h3>
+
+        <ul class="blocks-grid" data-reveal>
+          <li class="block">
+            <span class="block-num">164</span>
+            <p>Offshore &middot; Open Acreage / Bid Round</p>
+          </li>
+          <li class="block">
+            <span class="block-num">165</span>
+            <p>Offshore &middot; Open Acreage / Bid Round</p>
+          </li>
+          <li class="block">
+            <span class="block-num">177</span>
+            <p>Offshore &middot; Open Acreage / Bid Round</p>
+          </li>
+          <li class="block">
+            <span class="block-num">178</span>
+            <p>Offshore &middot; Open Acreage / Bid Round</p>
+          </li>
+          <li class="block">
+            <span class="block-num">204</span>
+            <p>Offshore &middot; Open Acreage / Bid Round</p>
+          </li>
+        </ul>
+
+        <p class="note-strip" data-reveal>
+          <strong>Additional acreage available.</strong> Beyond the featured blocks above, additional open offshore blocks and direct-negotiation acreage are available through the Somali Petroleum Authority. Competitive licensing momentum continues into 2027 &mdash; early engagement positions your bid ahead of the next round.
+        </p>
+
+        <!-- Market validation -->
+        <h3 class="region-head" style="margin: 3rem 0 1rem;">Market Validation &mdash; Active Operators</h3>
+
+        <div class="market-grid" data-reveal>
+          <div class="market-media">
+            <img src="https://images.unsplash.com/photo-1633155617309-6201a8096e8a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="900" height="1125" loading="lazy" decoding="async"
+                 alt="Oil field and energy infrastructure">
+            <span class="market-label">Active in Somalia</span>
+          </div>
+
+          <ul class="operators-strip">
+            <li>
+              <span class="operator-name">TPAO</span>
+              <p><strong>3 offshore + 3 onshore blocks</strong> &mdash; PSA signed, drilling stage.</p>
+            </li>
+            <li>
+              <span class="operator-name">Coastline Exploration</span>
+              <p><strong>7 offshore blocks</strong> &mdash; active PSA, exploration underway.</p>
+            </li>
+            <li>
+              <span class="operator-name">Liberty Petroleum</span>
+              <p><strong>3 deepwater blocks</strong> including blocks 152 &amp; 153 &mdash; active PSA.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW WE HELP ============ -->
+    <section class="section about" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">03</span> How We Help You Win &amp; Close the Contract</p>
+          <h2 id="process-title" class="section-title">From block selection to <em>ratification</em>.</h2>
+          <p class="section-intro">Four steps &mdash; each one built around getting your team from initial interest to a signed, ratified Production Sharing Agreement.</p>
+        </header>
+
+        <ol class="step-list" data-reveal>
+          <li>
+            <h3>Data Room &amp; Block Selection</h3>
+            <p>Reviewing available 2D/3D seismic and geological data to shortlist target blocks &mdash; for example 164, 165, 177, 178, or 204 &mdash; based on your exploration strategy, acreage requirements and technical fit.</p>
+          </li>
+          <li>
+            <h3>Technical, Financial &amp; Local-Content Proposal</h3>
+            <p>Structuring compliant bids aligned with MOPMR and SPA evaluation criteria &mdash; covering technical work programs, financial commitments, and local-content plans that meet Somalia's regulatory framework.</p>
+          </li>
+          <li>
+            <h3>Direct Government Liaison &amp; PSA Negotiation</h3>
+            <p>Representing and guiding your team through Production Sharing Agreement (PSA) negotiations under the Petroleum Law &mdash; with direct access to the officials and decision-makers who move the process forward.</p>
+          </li>
+          <li>
+            <h3>Ratification &amp; Contract Execution</h3>
+            <p>Seeing the contract through formal ratification so your exploration work program commences smoothly &mdash; from the day of signature through to first mobilisation.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ WHY PARTNER ============ -->
+    <section class="section divisions" id="why" aria-labelledby="why-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">04</span> Why Partner With Us</p>
+          <h2 id="why-title" class="section-title">Direct access. <em>Full follow-through.</em></h2>
+          <p class="section-intro">Most advisory firms make introductions. We provide the relationship, the regulatory knowledge, and the on-the-ground execution that turns interest into a ratified contract.</p>
+        </header>
+
+        <ul class="value-grid" data-reveal>
+
+          <li class="value-card">
+            <h3>Direct Government Office Access</h3>
+            <p>Senior-level relationships with the Somali Ministry of Petroleum and Mineral Resources (MOPMR) and the Somali Petroleum Authority (SPA) &mdash; the people who move decisions forward.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Full Contract Follow-Through</h3>
+            <p>No dropped handoffs. We stay involved from your first enquiry through data room access, bid preparation, PSA negotiation, ratification, and work-program launch.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Transparent PSA &amp; Regulatory Alignment</h3>
+            <p>All structuring and advice aligned with Somalia's Petroleum Law, Petroleum Regulations 2025, EITI transparency commitments, and local-content requirements.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Local Operations &amp; Security Coordination</h3>
+            <p>Ground coordination, stakeholder alignment, logistics, and security planning inside Somalia &mdash; handled by people who are there, not people who visit.</p>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">05</span> Confidential Inquiry</p>
+          <h2 id="contact-title" class="section-title">Ready to Explore Somalia's Open Petroleum Blocks?</h2>
+          <p class="lead">Qualified energy firms, operators, and investors are invited to request a private briefing on available acreage, data access, and PSA timelines.</p>
+          <p>All inquiries are treated as confidential. We will respond directly with a briefing proposal, and we are happy to arrange a private consultation at a time and location that suits your team.</p>
+
+          <dl class="contact-details">
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></dd>
+            </div>
+            <div>
+              <dt>Telephone</dt>
+              <dd><a href="tel:+447943146345">+44 7943 146345</a></dd>
+            </div>
+            <div>
+              <dt>Address</dt>
+              <dd>Hawkins Road, London UK NW10 9DF</dd>
+            </div>
+            <div>
+              <dt>Confidentiality</dt>
+              <dd>All inquiries are handled under strict confidentiality. Briefings are arranged privately for qualified firms.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="form-panel" data-reveal>
+          <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="7583fe1c-b44f-4757-bfa0-e66166a07b3f">
+            <input type="hidden" name="from_name" value="AM Petroleum — Construction Website">
+            <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-name" type="text" name="name" placeholder="Full Name" autocomplete="name" required aria-describedby="f-name-error">
+                <p class="field-error" id="f-name-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-company">Company <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-company" type="text" name="company" placeholder="Company Name" autocomplete="organization" required aria-describedby="f-company-error">
+                <p class="field-error" id="f-company-error"></p>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-email">Work Email <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-email" type="email" name="email" placeholder="name@company.com" autocomplete="email" required aria-describedby="f-email-error">
+                <p class="field-error" id="f-email-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-phone">Phone / WhatsApp <span class="optional">(optional)</span></label>
+                <input id="f-phone" type="tel" name="phone" placeholder="+44 …" autocomplete="tel" aria-describedby="f-phone-error">
+                <p class="field-error" id="f-phone-error"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-subject">Block(s) of Interest <span class="req" aria-hidden="true">*</span></label>
+              <div class="select-wrap">
+                <select id="f-subject" name="subject" required aria-describedby="f-subject-error">
+                  <option value="">Select Block(s) of Interest</option>
+                  <option value="Block 164">Block 164 — Offshore</option>
+                  <option value="Block 165">Block 165 — Offshore</option>
+                  <option value="Block 177">Block 177 — Offshore</option>
+                  <option value="Block 178">Block 178 — Offshore</option>
+                  <option value="Block 204">Block 204 — Offshore</option>
+                  <option value="Multiple Blocks">Multiple Blocks</option>
+                  <option value="Additional Open Acreage">Additional Open Acreage</option>
+                  <option value="Direct Negotiation Acreage">Direct Negotiation Acreage</option>
+                  <option value="Not Sure Yet — Need Guidance">Not Sure Yet — Need Guidance</option>
+                </select>
+              </div>
+              <p class="field-error" id="f-subject-error"></p>
+            </div>
+
+            <div class="field">
+              <label for="f-message">Message <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="f-message" name="message" rows="5" placeholder="Tell us about your interest — target blocks, exploration strategy, timeline, or questions" required aria-describedby="f-message-error"></textarea>
+              <p class="field-error" id="f-message-error"></p>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-silver btn-submit">
+                <span class="btn-label">Send Confidential Inquiry</span>
+                <span class="btn-spinner" aria-hidden="true"></span>
+              </button>
+              <p class="form-note">Fields marked <span class="req">*</span> are required. All inquiries are confidential.</p>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+
+          <div class="form-success" id="form-success" hidden tabindex="-1">
+            <span class="success-mark" aria-hidden="true"></span>
+            <h3>Thank you. Your confidential inquiry has been received.</h3>
+            <p>A member of the AM Petroleum team will be in touch with you shortly to arrange your private briefing.</p>
+            <button type="button" class="btn btn-outline" id="form-reset">Send another inquiry</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="/" aria-label="AM Construction — home">
+            <img class="brand-mark" src="/construction-logo.webp" width="720" height="851" alt="">
+            <span class="brand-text">
+              <span class="brand-name">AM Construction</span>
+              <span class="brand-sub">Group</span>
+            </span>
+          </a>
+          <p>AM Construction delivers commercial and residential buildings, solar and wind energy installations, excavation works and urban development. A division of AM International Group.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Petroleum</h3>
+          <ul>
+            <li><a href="#about">About &amp; Government Support</a></li>
+            <li><a href="#blocks">Open Blocks</a></li>
+            <li><a href="#process">How We Help</a></li>
+            <li><a href="#why">Why Partner</a></li>
+            <li><a href="#contact">Confidential Inquiry</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Group Divisions</h3>
+          <ul>
+            <li><a href="https://marketing.am-internationalgroup.com">AM Marketing</a></li>
+            <li><a href="https://tourism.am-internationalgroup.com">AM Tourism</a></li>
+            <li><a href="https://properties.am-internationalgroup.com">AM Properties</a></li>
+            <li><a href="https://fmcg.am-internationalgroup.com">AM FMCG &amp; Commodities</a></li>
+            <li><a href="https://manpower.am-internationalgroup.com">AM Manpower</a></li>
+            <li><a href="https://logistics.am-internationalgroup.com">AM Logistics</a></li>
+            <li><a href="https://investments.am-internationalgroup.com">AM Investments</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="footer-contact">
+            <li><span>Email</span><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></li>
+            <li><span>Telephone</span><a href="tel:+447943146345">+44 7943 146345</a></li>
+            <li><span>Group</span><a href="https://am-internationalgroup.com">am-internationalgroup.com</a></li>
+            <li><span>Address</span>Hawkins Road, London UK NW10 9DF</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> AM International Group. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="https://am-internationalgroup.com/privacy.html">Privacy Policy</a>
+          <a href="https://am-internationalgroup.com/terms.html">Terms of Use</a>
+        </div>
+      </div>
+
+      <p class="legal-note" style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line);">
+        All licensing and contract terms are governed by the Federal Republic of Somalia's Petroleum Law, the Ministry of Petroleum and Mineral Resources (MOPMR), and Somali Petroleum Authority (SPA) regulations. Information on this page is for informational purposes only and does not constitute a binding offer, legal advice, or a guarantee of licensing outcomes. AM Construction is an advisory and liaison provider — it does not act as a licensed operator and does not itself hold or transfer petroleum rights. All block selections, bid submissions, and PSA negotiations are subject to approval by MOPMR and the SPA and are governed by the laws of the Federal Republic of Somalia.
+      </p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
