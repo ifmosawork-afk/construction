@@ -1,0 +1,1232 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Commercial &amp; Residential Buildings | Hot-Climate Construction | AM Construction</title>
+  <meta name="description" content="Commercial and residential buildings across Somalia and East Africa — designed for hot climates, delivered by a Kenya workforce and a senior project manager with Skanska Sweden experience. Every building type, every scale.">
+  <link rel="canonical" href="https://construction.am-internationalgroup.com/buildings">
+  <meta name="theme-color" content="#0e0e10">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AM Construction">
+  <meta property="og:title" content="Commercial &amp; Residential Buildings | Hot-Climate Construction">
+  <meta property="og:description" content="Buildings designed for hot climates, delivered by a Kenya workforce and Skanska-trained project management. Every building type, every scale.">
+  <meta property="og:url" content="https://construction.am-internationalgroup.com/buildings">
+  <meta property="og:image" content="https://construction.am-internationalgroup.com/construction-logo.webp">
+  <meta property="og:image:alt" content="AM Construction logo">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Commercial &amp; Residential Buildings">
+  <meta name="twitter:description" content="Hot-climate buildings, Kenya workforce, Skanska-experienced project management.">
+  <meta name="twitter:image" content="https://construction.am-internationalgroup.com/construction-logo.webp">
+
+  <link rel="icon" type="image/webp" href="/construction-logo.webp">
+  <link rel="apple-touch-icon" href="/construction-logo.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap">
+
+  <link rel="stylesheet" href="https://am-internationalgroup.com/style.css">
+
+  <style>
+    /* ============ BUILDINGS PAGE ============ */
+
+    .about-grid--flip {
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    }
+    .about-grid--flip .about-media { order: 2; }
+    .about-grid--flip .about-copy { order: 1; }
+
+    /* Narrow text-only sections */
+    .text-narrow {
+      max-width: 50rem;
+      margin: 0;
+    }
+    .text-narrow > p {
+      color: var(--text-muted);
+      line-height: 1.7;
+      margin-bottom: 1.1em;
+    }
+    .text-narrow > p.lead {
+      color: var(--text);
+      font-size: clamp(1.15rem, 1.6vw, 1.3rem);
+      font-weight: 300;
+    }
+
+    /* Two-column text blocks */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem 3.5rem;
+      margin-top: 2.5rem;
+    }
+    .two-col h3 {
+      font-family: var(--font-display);
+      font-size: 1.6rem;
+      line-height: 1.15;
+      color: var(--silver-light);
+      margin: 0 0 1rem;
+    }
+    .two-col p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin: 0 0 1rem;
+    }
+
+    /* Deep list */
+    .deep-list {
+      margin: 1rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 0.9rem;
+    }
+    .deep-list li {
+      position: relative;
+      padding-left: 1.3rem;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+    .deep-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.6em;
+      width: 6px;
+      height: 6px;
+      background: var(--burgundy);
+      transform: rotate(45deg);
+    }
+    .deep-list strong { color: var(--silver-light); font-weight: 500; }
+
+    /* Building categories grid */
+    .building-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+      list-style: none;
+      margin: 2.5rem 0 0;
+      padding: 0;
+    }
+    .building-card {
+      padding: 2rem 1.8rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--line-strong);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .building-card:hover {
+      border-color: var(--line-strong);
+      border-top-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .building-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      line-height: 1.15;
+      margin: 0 0 0.5rem;
+      color: var(--silver-light);
+    }
+    .building-card > p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0 0 1.2rem;
+      line-height: 1.55;
+    }
+    .building-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.45rem 1.2rem;
+    }
+    .building-list li {
+      position: relative;
+      padding-left: 1rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+    .building-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.55em;
+      width: 5px;
+      height: 5px;
+      background: var(--burgundy);
+      transform: rotate(45deg);
+    }
+
+    /* Specialist capabilities strip */
+    .special-strip {
+      margin: 2.5rem 0 0;
+      padding: 1.5rem 1.7rem;
+      background: var(--charcoal);
+      border: 1px solid var(--line);
+      border-left: 2px solid var(--burgundy);
+    }
+    .special-strip h3 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      color: var(--silver-light);
+      margin: 0 0 1rem;
+      line-height: 1.15;
+    }
+    .special-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .special-list li {
+      padding: 0.45rem 0.95rem;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--silver);
+      background: var(--graphite);
+      border: 1px solid var(--line-strong);
+      border-radius: 2px;
+    }
+
+    /* Feature cards grid (3-col) */
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+      list-style: none;
+      margin: 1.5rem 0 0;
+      padding: 0;
+    }
+    .feature-card {
+      padding: 1.8rem 1.5rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--line-strong);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .feature-card:hover {
+      border-color: var(--line-strong);
+      border-top-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .feature-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      line-height: 1.15;
+      margin: 0 0 0.6rem;
+      color: var(--silver-light);
+    }
+    .feature-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Step list */
+    .step-list {
+      margin: 1.5rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      counter-reset: step;
+    }
+    .step-list li {
+      position: relative;
+      padding: 1.5rem 1.6rem 1.5rem 4.2rem;
+      background: var(--graphite);
+      counter-increment: step;
+      transition: background-color 0.4s var(--ease);
+    }
+    .step-list li:hover { background: var(--graphite-2); }
+    .step-list li::before {
+      content: counter(step, decimal-leading-zero);
+      position: absolute;
+      left: 1.6rem;
+      top: 1.4rem;
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      line-height: 1;
+      color: var(--burgundy);
+      filter: brightness(1.6);
+    }
+    .step-list h3 {
+      font-size: 1.15rem;
+      font-weight: 500;
+      color: var(--silver-light);
+      margin: 0 0 0.35rem;
+      line-height: 1.2;
+    }
+    .step-list p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Quality / safety / standards — 4-block grid */
+    .qss-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+      list-style: none;
+      margin: 2rem 0 0;
+      padding: 0;
+    }
+    .qss-card {
+      padding: 2rem 1.8rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-left: 2px solid var(--burgundy);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .qss-card:hover {
+      border-color: var(--line-strong);
+      border-left-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .qss-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      line-height: 1.15;
+      margin: 0 0 0.6rem;
+      color: var(--silver-light);
+    }
+    .qss-card > p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0 0 1rem;
+      line-height: 1.55;
+    }
+    .qss-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 0.55rem;
+    }
+    .qss-list li {
+      position: relative;
+      padding-left: 1.1rem;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+    .qss-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.6em;
+      width: 5px;
+      height: 5px;
+      background: var(--burgundy);
+      transform: rotate(45deg);
+    }
+
+    /* Value cards — why companies choose us */
+    .value-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+      list-style: none;
+      margin: 2rem 0 0;
+      padding: 0;
+    }
+    .value-card {
+      padding: 1.8rem 1.6rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-left: 2px solid var(--burgundy);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .value-card:hover {
+      border-color: var(--line-strong);
+      border-left-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .value-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      line-height: 1.15;
+      margin: 0 0 0.6rem;
+      color: var(--silver-light);
+    }
+    .value-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Callout */
+    .callout {
+      margin: 2rem 0 0;
+      padding: 1.5rem 1.7rem;
+      border-left: 2px solid var(--burgundy);
+      background: rgba(76, 15, 26, 0.22);
+      font-size: 1.02rem;
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .callout strong { color: var(--silver-light); font-weight: 500; }
+
+    /* Stats strip */
+    .stat-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      list-style: none;
+      margin: 2.5rem 0 0;
+      padding: 0;
+    }
+    .stat-strip li {
+      background: var(--graphite);
+      padding: 1.5rem 1.3rem;
+    }
+    .stat-value {
+      display: block;
+      font-family: var(--font-display);
+      font-size: clamp(1.8rem, 2.6vw, 2.4rem);
+      line-height: 1;
+      color: var(--silver-light);
+      margin-bottom: 0.45rem;
+    }
+    .stat-label {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      line-height: 1.4;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .about-grid--flip { grid-template-columns: 1fr; }
+      .about-grid--flip .about-media,
+      .about-grid--flip .about-copy { order: initial; }
+      .two-col { grid-template-columns: 1fr; gap: 2rem; }
+      .building-grid { grid-template-columns: 1fr; }
+      .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .qss-grid { grid-template-columns: 1fr; }
+      .value-grid { grid-template-columns: 1fr; }
+      .stat-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 720px) {
+      .building-list { grid-template-columns: 1fr; }
+      .feature-grid { grid-template-columns: 1fr; }
+      .stat-strip { grid-template-columns: 1fr; }
+    }
+  </style>
+
+  <link rel="preload" as="image"
+        href="https://images.unsplash.com/photo-1429497419816-9ca5cfb4571a?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+        fetchpriority="high">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="https://am-internationalgroup.com/script.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Commercial & Residential Building Construction",
+    "serviceType": "Building Construction",
+    "url": "https://construction.am-internationalgroup.com/buildings",
+    "description": "Commercial and residential buildings across Somalia and East Africa — designed for hot climates, delivered by a Kenya workforce and Skanska-experienced project management.",
+    "provider": {
+      "@type": "Organization",
+      "name": "AM Construction",
+      "url": "https://construction.am-internationalgroup.com/",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "AM International Group",
+        "url": "https://am-internationalgroup.com/"
+      }
+    },
+    "areaServed": [
+      { "@type": "Country", "name": "Somalia" },
+      { "@type": "Country", "name": "Kenya" },
+      { "@type": "Country", "name": "Ethiopia" }
+    ]
+  }
+  </script>
+</head>
+<body class="has-hero buildings-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="AM Construction — home">
+        <img class="brand-mark" src="/construction-logo.webp" width="720" height="851" alt="">
+        <span class="brand-text">
+          <span class="brand-name">AM Construction</span>
+          <span class="brand-sub">Group</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="visually-hidden">Open menu</span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="https://am-internationalgroup.com/" aria-label="AM International Group home">Home</a></li>
+          <li><a class="nav-link" href="/">Construction</a></li>
+          <li><a class="nav-link is-active" href="/buildings" aria-current="page">Buildings</a></li>
+          <li><a class="nav-link" href="#why">Why Us</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-cta">
+            <a class="btn btn-outline btn-sm" href="#contact">Request a Quote</a>
+          </li>
+        </ul>
+
+        <div class="nav-panel-footer">
+          <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+          <a href="tel:+447943146345">+44 7943 146345</a>
+        </div>
+      </nav>
+
+      <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1429497419816-9ca5cfb4571a?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+             width="1600" height="900" alt="" fetchpriority="high">
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">AM Construction &middot; Commercial &amp; Residential Buildings</p>
+          <h1 id="hero-title" class="hero-title">
+            <span class="line">Buildings That</span>
+            <span class="line line-accent">Beat the Heat.</span>
+            <span class="line">Built to Last.</span>
+          </h1>
+          <p class="hero-lead">Commercial and residential buildings across Somalia and East Africa &mdash; designed for hot climates, delivered by a Kenya workforce and a senior project manager with Skanska Sweden experience. Every building type, every scale, one contractor.</p>
+          <div class="hero-actions">
+            <a class="btn btn-silver" href="#what-we-build">What We Build</a>
+            <a class="btn btn-outline" href="#contact">Request a Quote</a>
+          </div>
+        </div>
+
+        <figure class="hero-emblem">
+          <div class="emblem-frame">
+            <img src="/construction-logo.webp" width="720" height="851" alt="AM Construction logo">
+          </div>
+          <figcaption>Built for the Climate</figcaption>
+        </figure>
+      </div>
+
+      <a class="hero-scroll" href="#about" aria-label="Scroll to About">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- Sector band -->
+    <div class="sector-band" aria-hidden="true">
+      <div class="sector-track">
+        <span>Villas</span><span>Apartments</span><span>Offices</span><span>Retail</span><span>Hotels</span><span>Warehouses</span><span>Schools</span><span>Clinics</span><span>Mixed-Use</span><span>Hot-Climate Design</span><span>Design &amp; Build</span>
+        <span>Villas</span><span>Apartments</span><span>Offices</span><span>Retail</span><span>Hotels</span><span>Warehouses</span><span>Schools</span><span>Clinics</span><span>Mixed-Use</span><span>Hot-Climate Design</span><span>Design &amp; Build</span>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1599707254554-027aeb4deacd?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="A modern building under construction">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Every building</span>
+            <span class="plate-number">Every</span>
+            <span class="plate-label">Scale</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">01</span> About Our Buildings</p>
+          <h2 id="about-title" class="section-title">Buildings that work <em>with the climate</em>, not against it.</h2>
+          <p class="lead">We build commercial and residential buildings for Somalia and East Africa &mdash; designed from the ground up for the realities of a hot climate, and delivered by a team with international standards and local knowledge.</p>
+          <p>Most buildings in the region are designed for temperate climates and then dropped into a hot one. They overheat, they depend on constant air conditioning, and they cost a fortune to run. We do the opposite: we design the building around the climate from the very first sketch.</p>
+          <p>From a single villa to a multi-storey office block, from a school to a warehouse, we bring the same discipline to every project &mdash; whether it's one building or a full development programme.</p>
+
+          <ul class="pillars" aria-label="What makes our buildings different">
+            <li>Hot-climate design</li>
+            <li>International standards</li>
+            <li>Local workforce</li>
+            <li>Every scale</li>
+          </ul>
+
+          <div class="about-contact">
+            <p class="about-contact-label">Speak with the buildings team</p>
+            <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+            <a href="tel:+447943146345">+44 7943 146345</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT WE BUILD ============ -->
+    <section class="section divisions" id="what-we-build" aria-labelledby="what-we-build-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-index">02</span> What We Build</p>
+            <h2 id="what-we-build-title" class="section-title">Every building type, <em>every scale</em>.</h2>
+          </div>
+          <p class="section-intro">Residential, commercial, institutional, mixed-use &mdash; if it's a building you need, we build it. Here is the full range of what we deliver.</p>
+        </header>
+
+        <div class="about-grid about-grid--flip" data-reveal>
+          <div class="about-media">
+            <div class="about-image">
+              <img src="https://images.unsplash.com/photo-1621511075938-f03482369feb?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                   width="760" height="951" loading="lazy" decoding="async"
+                   alt="Buildings under construction — residential and commercial">
+            </div>
+            <div class="about-plate" aria-hidden="true">
+              <span class="plate-label">Building types</span>
+              <span class="plate-number">All</span>
+              <span class="plate-label">One contractor</span>
+            </div>
+          </div>
+
+          <div class="about-copy">
+            <p class="eyebrow"><span class="eyebrow-index">03</span> The Full Range</p>
+            <h3 class="section-title" style="font-size: clamp(1.8rem, 2.8vw, 2.4rem);">Everything you need to build. <em>And everything in between.</em></h3>
+            <p class="lead">Four categories of building, one construction partner. From a single-family villa to a mixed-use tower, from a corner shop to a shopping centre &mdash; we deliver buildings of every type, size, and complexity.</p>
+            <p>Every category below is something we build regularly &mdash; not the occasional one-off. We know the design considerations, the compliance requirements, the material supply chains, and the trades required for each one.</p>
+          </div>
+        </div>
+
+        <!-- Four category cards -->
+        <ul class="building-grid" data-reveal>
+
+          <li class="building-card">
+            <h3>Residential Buildings</h3>
+            <p>Homes of every kind &mdash; from single villas to full gated communities.</p>
+            <ul class="building-list">
+              <li>Villas &amp; detached homes</li>
+              <li>Apartments &amp; apartment blocks</li>
+              <li>Townhouses &amp; terraced housing</li>
+              <li>Gated communities</li>
+              <li>Staff &amp; worker housing</li>
+              <li>Compound developments</li>
+              <li>Extended family homes</li>
+              <li>Beach &amp; holiday villas</li>
+            </ul>
+          </li>
+
+          <li class="building-card">
+            <h3>Commercial Buildings</h3>
+            <p>Offices, retail, hospitality, industrial &mdash; the buildings that drive business.</p>
+            <ul class="building-list">
+              <li>Office buildings</li>
+              <li>Retail &amp; shopping centres</li>
+              <li>Hotels &amp; hospitality</li>
+              <li>Warehouses &amp; logistics</li>
+              <li>Factories &amp; industrial</li>
+              <li>Showrooms &amp; dealerships</li>
+              <li>Banks &amp; financial buildings</li>
+              <li>Restaurants &amp; cafés</li>
+            </ul>
+          </li>
+
+          <li class="building-card">
+            <h3>Institutional Buildings</h3>
+            <p>Schools, clinics, government &mdash; the buildings that serve communities.</p>
+            <ul class="building-list">
+              <li>Schools &amp; universities</li>
+              <li>Clinics &amp; hospitals</li>
+              <li>Government buildings</li>
+              <li>Community centres</li>
+              <li>Religious buildings</li>
+              <li>Sports &amp; recreation</li>
+            </ul>
+          </li>
+
+          <li class="building-card">
+            <h3>Mixed-Use &amp; Special</h3>
+            <p>Complex developments and specialist building types.</p>
+            <ul class="building-list">
+              <li>Mixed-use developments</li>
+              <li>Multi-storey towers</li>
+              <li>Adaptive reuse</li>
+              <li>Extensions &amp; additions</li>
+              <li>Fit-out &amp; interiors</li>
+              <li>Custom &amp; specialist buildings</li>
+            </ul>
+          </li>
+
+        </ul>
+
+        <!-- Specialist capabilities strip -->
+        <div class="special-strip" data-reveal>
+          <h3>Also included in every project</h3>
+          <ul class="special-list">
+            <li>Design &amp; Build</li>
+            <li>Refurbishment</li>
+            <li>Extensions</li>
+            <li>Fit-Out</li>
+            <li>Structural Works</li>
+            <li>MEP Coordination</li>
+            <li>Site Supervision</li>
+            <li>Project Management</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOT WEATHER + OUR TEAM ============ -->
+    <section class="section about" id="climate-team" aria-labelledby="climate-team-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">04</span> Hot Weather Specialists &amp; Our Team</p>
+          <h2 id="climate-team-title" class="section-title">Built for the heat. <em>Backed by world-class experience.</em></h2>
+          <p class="section-intro">We specialise in buildings for hot climates. Our team combines a Kenya workforce that relocates for projects, and a senior project manager from Sweden with Skanska experience.</p>
+        </header>
+
+        <div class="about-grid" data-reveal>
+          <div class="about-media">
+            <div class="about-image">
+              <img src="https://images.unsplash.com/photo-1576577610667-c9ea0ac983fd?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                   width="760" height="951" loading="lazy" decoding="async"
+                   alt="Building designed for hot climate conditions">
+            </div>
+            <div class="about-plate" aria-hidden="true">
+              <span class="plate-label">Hot weather</span>
+              <span class="plate-number">Specialists</span>
+              <span class="plate-label">Skanska-trained PM</span>
+            </div>
+          </div>
+
+          <div class="about-copy">
+            <p class="eyebrow"><span class="eyebrow-index">05</span> Why It Matters</p>
+            <h3 class="section-title" style="font-size: clamp(1.8rem, 2.8vw, 2.4rem);">Buildings that stay cool without <em>fighting the sun</em>.</h3>
+            <p class="lead">A building that fights the sun costs a fortune to run. A building that works with it stays comfortable for free. We design for the second.</p>
+            <p>Somalia's climate is one of the harshest in the world &mdash; intense solar exposure, high ambient temperatures, and long dry seasons. A building designed for Europe and dropped into this climate will overheat, waste energy, and cost its owners money every single day. A building designed for the climate &mdash; from the very first sketch &mdash; stays cool naturally.</p>
+            <p>Our team has built through Somalia's heat, Kenya's coastal humidity, and the highland temperature swings. We know what works &mdash; and what doesn't.</p>
+          </div>
+        </div>
+
+        <!-- Two-column deep dive: hot climate + our team -->
+        <div class="two-col" data-reveal>
+
+          <div>
+            <h3>How we build for the heat</h3>
+            <ul class="deep-list">
+              <li><strong>Passive cooling design</strong> &mdash; building orientation, layout, and window placement designed to minimise solar gain while maximising natural airflow.</li>
+              <li><strong>Thermal mass</strong> &mdash; stone, brick and concrete walls absorb daytime heat and release it slowly at night &mdash; keeping the interior cool during the day.</li>
+              <li><strong>Natural ventilation</strong> &mdash; cross-ventilation, stack ventilation and shaded openings designed to pull cool air through the building and push hot air out.</li>
+              <li><strong>Deep shading</strong> &mdash; roof overhangs, brise-soleil, vertical fins and shading devices to block direct sun from windows and walls.</li>
+              <li><strong>Reflective &amp; insulated roofs</strong> &mdash; light-coloured, high-albedo roofing reflects heat; roof insulation stops it penetrating the ceiling.</li>
+              <li><strong>Courtyards &amp; shaded outdoor space</strong> &mdash; internal courtyards create cool zones and drive airflow through the building.</li>
+              <li><strong>High ceilings &amp; narrow floor plans</strong> &mdash; taller ceilings let hot air rise above habitable zones; narrower plans allow airflow through the depth of the building.</li>
+              <li><strong>Light-coloured external finishes</strong> &mdash; reflective external walls reduce the amount of heat absorbed into the building fabric.</li>
+              <li><strong>Minimal glass, well-placed</strong> &mdash; window size and orientation optimised to balance daylight against heat gain.</li>
+              <li><strong>Materials that last</strong> &mdash; selected for hot-climate durability, low maintenance, and low replacement cycles over the building's lifetime.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Our team</h3>
+            <ul class="deep-list">
+              <li><strong>Kenya workforce</strong> &mdash; an experienced team from Kenya that relocates for projects across Somalia and East Africa. Skilled tradespeople, site supervisors, foremen, and skilled labourers.</li>
+              <li><strong>Senior project manager from Sweden</strong> &mdash; brings years of international project management experience from <strong>Skanska</strong>, one of the world's largest and most respected construction groups.</li>
+              <li><strong>International standards, local execution</strong> &mdash; Skanska-trained project management discipline applied to East African sites, with local teams who know the ground, the supply chain and the regulations.</li>
+              <li><strong>Relocation-ready teams</strong> &mdash; our workforce moves to where the project is. Mobile, experienced, and self-sufficient on remote sites.</li>
+              <li><strong>Full site capability</strong> &mdash; from a single team on a single site to multiple crews working across different locations simultaneously.</li>
+              <li><strong>Discipline &amp; safety culture</strong> &mdash; Skanska-style project controls, safety management, and quality assurance built into every phase.</li>
+            </ul>
+          </div>
+
+        </div>
+
+        <div class="callout" data-reveal>
+          <strong>What this means for your project:</strong> you get the discipline and standards of a Scandinavian-grade project management approach, delivered by a workforce that knows Somalia and East Africa from the inside out. The best of both worlds &mdash; international standards, local execution.
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MEGA PROJECTS ============ -->
+    <section class="section divisions" id="mega-projects" aria-labelledby="mega-projects-title">
+      <div class="container about-grid about-grid--flip">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1602497485099-e41a116a272c?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="Mega project workforce on site">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Mega projects</span>
+            <span class="plate-number">Global</span>
+            <span class="plate-label">Workforce</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">06</span> Mega Projects &amp; Global Workforce</p>
+          <h2 id="mega-projects-title" class="section-title">No project <em>too large</em>.</h2>
+          <p class="lead">For mega projects, we have a pool of talented labourers from all over the world &mdash; ready to mobilise to any site, in any quantity, at any time.</p>
+          <p>Large projects need large teams. Multiple buildings going up at once. Sites spread across different locations. Hundreds of trades on the same programme. That is where our global workforce advantage kicks in.</p>
+          <p>Through the AM International Group network &mdash; including our sister company AM Manpower &mdash; we can scale up teams rapidly and coordinate multiple crews, subcontractors and supply chains across the full programme. Whether it is a residential development, a commercial complex, or a multi-site institutional programme, we have the people, the systems, and the process to deliver.</p>
+
+          <ul class="pillars" aria-label="Mega project capabilities">
+            <li>Global labour pool</li>
+            <li>Rapid mobilisation</li>
+            <li>Multi-site teams</li>
+            <li>Full coordination</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container">
+        <ul class="feature-grid" data-reveal style="margin-top: 2.5rem;">
+
+          <li class="feature-card">
+            <h3>Global Labour Pool</h3>
+            <p>Skilled tradespeople, technicians, and labourers from across the world &mdash; ready to deploy to Somalia, Kenya, and the wider region for large programmes.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Rapid Mobilisation</h3>
+            <p>When a mega project needs to move fast, we can mobilise full teams within weeks &mdash; bringing in vetted, experienced workers on short notice.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Multi-Site Coordination</h3>
+            <p>Multiple buildings going up at once? We coordinate site managers, teams, logistics, and material supply across all locations simultaneously.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Programme Management</h3>
+            <p>Large programmes need disciplined controls &mdash; scheduling, cost, quality, safety, and reporting. We run them with the rigour that mega projects demand.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Subcontractor Management</h3>
+            <p>We coordinate specialist subcontractors &mdash; MEP, facade, lifts, fit-out &mdash; working alongside our own teams to deliver the complete building.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Group Backing</h3>
+            <p>AM International Group's eight divisions work together &mdash; construction, manpower, logistics, FMCG, and more &mdash; to support large and complex programmes.</p>
+          </li>
+
+        </ul>
+
+        <ul class="stat-strip" data-reveal>
+          <li>
+            <span class="stat-value">100s</span>
+            <span class="stat-label">Of workers mobilised for mega projects</span>
+          </li>
+          <li>
+            <span class="stat-value">Global</span>
+            <span class="stat-label">Labour pool from multiple continents</span>
+          </li>
+          <li>
+            <span class="stat-value">Multi</span>
+            <span class="stat-label">Site coordination and programme management</span>
+          </li>
+          <li>
+            <span class="stat-value">8</span>
+            <span class="stat-label">Group divisions available to support mega projects</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ HOW WE DELIVER ============ -->
+    <section class="section about" id="how-we-deliver" aria-labelledby="how-we-deliver-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">07</span> How We Deliver Projects</p>
+          <h2 id="how-we-deliver-title" class="section-title">From brief to <em>handover</em>, in six steps.</h2>
+          <p class="section-intro">Every building project we run follows the same disciplined delivery sequence &mdash; whether it is a single villa or a multi-building programme. No surprises, no dropped handoffs, no lost information.</p>
+        </header>
+
+        <ol class="step-list" data-reveal>
+          <li>
+            <h3>Brief &amp; Feasibility Review</h3>
+            <p>We start by understanding what you need: the brief, the site, the budget, and the timeline. We identify constraints, risks, and opportunities before any design work begins.</p>
+          </li>
+          <li>
+            <h3>Design &amp; Programme</h3>
+            <p>Working with your team &mdash; or with our design partners &mdash; we develop the design, agree the specification, and produce the programme. You know exactly what will be built, when, and for how much.</p>
+          </li>
+          <li>
+            <h3>Procurement &amp; Mobilisation</h3>
+            <p>Materials, subcontractors, equipment and workforce are lined up. Site access, offices, storage, welfare facilities and safety systems are put in place. Works begin.</p>
+          </li>
+          <li>
+            <h3>Construction &amp; Site Management</h3>
+            <p>The main build phase. Our site team manages the trades, sequences the work, controls quality and safety, and reports progress weekly. Any issue is flagged and resolved before it becomes a problem.</p>
+          </li>
+          <li>
+            <h3>Quality Control &amp; Inspections</h3>
+            <p>Every phase is inspected and tested &mdash; structures, MEP, finishes, external works. Third-party testing where required. Snagging runs throughout, not at the end, so nothing piles up.</p>
+          </li>
+          <li>
+            <h3>Handover &amp; Aftercare</h3>
+            <p>As-built documentation, warranties, test certificates and O&amp;M manuals are handed over. We remain reachable after handover &mdash; for snagging, warranty issues, and any support you need.</p>
+          </li>
+        </ol>
+
+        <!-- Contract options -->
+        <div class="special-strip" data-reveal>
+          <h3>Contract Options</h3>
+          <ul class="feature-grid" style="margin-top: 1rem;">
+
+            <li class="feature-card">
+              <h3>Design &amp; Build</h3>
+              <p>One contract, one point of responsibility. We handle design and construction end-to-end &mdash; you get a single team accountable for the finished building.</p>
+            </li>
+
+            <li class="feature-card">
+              <h3>Traditional</h3>
+              <p>Design by your architect, construction tendered and delivered by us. Standard construction contract with clear roles and clear pricing.</p>
+            </li>
+
+            <li class="feature-card">
+              <h3>Construction Management</h3>
+              <p>Owner-led projects with multiple trade contracts. We manage the site, coordinate the trades, and deliver the programme on the owner's behalf.</p>
+            </li>
+
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ QUALITY, SAFETY & STANDARDS ============ -->
+    <section class="section divisions" id="quality" aria-labelledby="quality-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">08</span> Quality, Safety &amp; Standards</p>
+          <h2 id="quality-title" class="section-title">Built to <em>international standards</em>.</h2>
+          <p class="section-intro">Every building we deliver is built to international standards of quality, safety, and compliance. Not aspirationally &mdash; operationally, on every single site, every single day.</p>
+        </header>
+
+        <ul class="qss-grid" data-reveal>
+
+          <li class="qss-card">
+            <h3>Quality Assurance</h3>
+            <p>Quality is built in, not inspected at the end. Our QA/QC systems run from the first day of construction to the final certificate.</p>
+            <ul class="qss-list">
+              <li>QA/QC plans and procedures for every project</li>
+              <li>Material testing and verification</li>
+              <li>Inspections at every stage of construction</li>
+              <li>Third-party inspections where required</li>
+              <li>As-built documentation and records</li>
+              <li>Snagging throughout &mdash; not just at the end</li>
+            </ul>
+          </li>
+
+          <li class="qss-card">
+            <h3>Health &amp; Safety</h3>
+            <p>A safe site is a productive site. Our HSE approach protects our workforce, our clients, and the communities we build in.</p>
+            <ul class="qss-list">
+              <li>HSE policy and management system</li>
+              <li>Risk assessments and method statements</li>
+              <li>Toolbox talks and daily briefings</li>
+              <li>Full PPE and site safety equipment</li>
+              <li>Incident reporting and investigation</li>
+              <li>Emergency procedures and first aid on site</li>
+            </ul>
+          </li>
+
+          <li class="qss-card">
+            <h3>Standards &amp; Compliance</h3>
+            <p>Every building we deliver complies with the relevant building codes and international standards &mdash; and we document it.</p>
+            <ul class="qss-list">
+              <li>Compliance with national building codes</li>
+              <li>International standards (BS, EN, ISO)</li>
+              <li>Structural design verification</li>
+              <li>Fire safety and egress compliance</li>
+              <li>Accessibility and universal design</li>
+              <li>Certificates of completion and occupancy</li>
+            </ul>
+          </li>
+
+          <li class="qss-card">
+            <h3>Environmental</h3>
+            <p>We build responsibly &mdash; minimising waste, protecting the site, and using materials that last.</p>
+            <ul class="qss-list">
+              <li>Waste management and recycling on site</li>
+              <li>Site restoration after completion</li>
+              <li>Dust and noise control during construction</li>
+              <li>Sustainable and durable materials where possible</li>
+              <li>Water management and runoff control</li>
+              <li>Erosion prevention and soil protection</li>
+            </ul>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ WHY COMPANIES CHOOSE US ============ -->
+    <section class="section about" id="why" aria-labelledby="why-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">09</span> Why Companies Choose Us</p>
+          <h2 id="why-title" class="section-title">What makes us the <em>right partner</em>.</h2>
+          <p class="section-intro">Six reasons companies &mdash; from single-building owners to multi-site developers &mdash; choose AM Construction to deliver their buildings.</p>
+        </header>
+
+        <ul class="value-grid" data-reveal>
+
+          <li class="value-card">
+            <h3>International Standards, Local Execution</h3>
+            <p>Project management expertise from Skanska Sweden, applied on the ground in Somalia and East Africa by teams who know the terrain, the supply chain and the regulations.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Hot-Climate Specialists</h3>
+            <p>We design and build for the climate from day one. Passive cooling, thermal mass, natural ventilation &mdash; buildings that stay cool without fighting the sun.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>One Team, Start to Finish</h3>
+            <p>From the first brief through to handover and aftercare. No dropped handoffs, no lost information, no miscommunication between teams.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Scalable Workforce</h3>
+            <p>A Kenya workforce that relocates for projects plus a global labour pool through AM International Group &mdash; scalable from a single building to a mega programme.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Transparent Reporting</h3>
+            <p>Weekly progress reports, milestone tracking, cost control updates, and open communication. You know exactly where your project stands, at every stage.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Full Building Capability</h3>
+            <p>Residential, commercial, institutional, mixed-use &mdash; every building type, every scale. Design &amp; Build, traditional, or managed contracts. Your choice.</p>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CTA BAND ============ -->
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container cta-inner">
+        <div>
+          <h2 id="cta-title">Ready to build?</h2>
+          <p>Tell us about your project &mdash; the building type, the site, the budget, the timeline. We will come back with an approach, a programme and a quote.</p>
+        </div>
+        <a class="btn btn-silver" href="#contact">Request a Quote</a>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">10</span> Request a Quote</p>
+          <h2 id="contact-title" class="section-title">Let's Build Something Together.</h2>
+          <p class="lead">Send us the building type, the location, and any specific requirements &mdash; and we will come back with an approach, a programme, and a quote.</p>
+
+          <dl class="contact-details">
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></dd>
+            </div>
+            <div>
+              <dt>Telephone</dt>
+              <dd><a href="tel:+447943146345">+44 7943 146345</a></dd>
+            </div>
+            <div>
+              <dt>Address</dt>
+              <dd>Hawkins Road, London UK NW10 9DF</dd>
+            </div>
+            <div>
+              <dt>Building Type</dt>
+              <dd>Select the relevant building type in the form and we will route your enquiry to the right team.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="form-panel" data-reveal>
+          <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="7583fe1c-b44f-4757-bfa0-e66166a07b3f">
+            <input type="hidden" name="from_name" value="AM Construction — Buildings">
+            <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-name" type="text" name="name" placeholder="Full Name" autocomplete="name" required aria-describedby="f-name-error">
+                <p class="field-error" id="f-name-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-company">Company Name</label>
+                <input id="f-company" type="text" name="company" placeholder="Company Name" autocomplete="organization">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-email">Email Address <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-email" type="email" name="email" placeholder="Email Address" autocomplete="email" required aria-describedby="f-email-error">
+                <p class="field-error" id="f-email-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-phone">Phone Number <span class="optional">(optional)</span></label>
+                <input id="f-phone" type="tel" name="phone" placeholder="Phone Number" autocomplete="tel" aria-describedby="f-phone-error">
+                <p class="field-error" id="f-phone-error"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-subject">Building Type / Enquiry <span class="req" aria-hidden="true">*</span></label>
+              <div class="select-wrap">
+                <select id="f-subject" name="subject" required aria-describedby="f-subject-error">
+                  <option value="">Select Enquiry Type</option>
+                  <option value="Residential — Villa / House">Residential — Villa / House</option>
+                  <option value="Residential — Apartment Block">Residential — Apartment Block</option>
+                  <option value="Residential — Townhouses">Residential — Townhouses</option>
+                  <option value="Residential — Staff / Worker Housing">Residential — Staff / Worker Housing</option>
+                  <option value="Residential — Gated Community">Residential — Gated Community</option>
+                  <option value="Commercial — Office">Commercial — Office</option>
+                  <option value="Commercial — Retail / Shopping">Commercial — Retail / Shopping</option>
+                  <option value="Commercial — Hotel / Hospitality">Commercial — Hotel / Hospitality</option>
+                  <option value="Commercial — Warehouse / Logistics">Commercial — Warehouse / Logistics</option>
+                  <option value="Commercial — Factory / Industrial">Commercial — Factory / Industrial</option>
+                  <option value="Institutional — School / University">Institutional — School / University</option>
+                  <option value="Institutional — Clinic / Hospital">Institutional — Clinic / Hospital</option>
+                  <option value="Institutional — Government Building">Institutional — Government Building</option>
+                  <option value="Mixed-Use Development">Mixed-Use Development</option>
+                  <option value="Refurbishment / Extension">Refurbishment / Extension</option>
+                  <option value="Fit-Out / Interiors">Fit-Out / Interiors</option>
+                  <option value="Design &amp; Build Enquiry">Design &amp; Build Enquiry</option>
+                  <option value="General Building Enquiry">General Building Enquiry</option>
+                </select>
+              </div>
+              <p class="field-error" id="f-subject-error"></p>
+            </div>
+
+            <div class="field">
+              <label for="f-message">Project Details <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="f-message" name="message" rows="5" placeholder="Tell us about the building, the location, and your timeline" required aria-describedby="f-message-error"></textarea>
+              <p class="field-error" id="f-message-error"></p>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-silver btn-submit">
+                <span class="btn-label">Submit Enquiry</span>
+                <span class="btn-spinner" aria-hidden="true"></span>
+              </button>
+              <p class="form-note">Fields marked <span class="req">*</span> are required.</p>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+
+          <div class="form-success" id="form-success" hidden tabindex="-1">
+            <span class="success-mark" aria-hidden="true"></span>
+            <h3>Thank you. Your enquiry has been received.</h3>
+            <p>A member of the AM Construction buildings team will be in touch with you shortly.</p>
+            <button type="button" class="btn btn-outline" id="form-reset">Send another enquiry</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="/" aria-label="AM Construction — home">
+            <img class="brand-mark" src="/construction-logo.webp" width="720" height="851" alt="">
+            <span class="brand-text">
+              <span class="brand-name">AM Construction</span>
+              <span class="brand-sub">Group</span>
+            </span>
+          </a>
+          <p>AM Construction delivers commercial and residential buildings, solar and wind energy installations, excavation works and urban development. A division of AM International Group.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Buildings</h3>
+          <ul>
+            <li><a href="#about">About Our Buildings</a></li>
+            <li><a href="#what-we-build">What We Build</a></li>
+            <li><a href="#climate-team">Hot Weather &amp; Team</a></li>
+            <li><a href="#mega-projects">Mega Projects</a></li>
+            <li><a href="#how-we-deliver">How We Deliver</a></li>
+            <li><a href="#quality">Quality &amp; Safety</a></li>
+            <li><a href="#why">Why Us</a></li>
+            <li><a href="#contact">Request a Quote</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Group Divisions</h3>
+          <ul>
+            <li><a href="https://marketing.am-internationalgroup.com">AM Marketing</a></li>
+            <li><a href="https://tourism.am-internationalgroup.com">AM Tourism</a></li>
+            <li><a href="https://properties.am-internationalgroup.com">AM Properties</a></li>
+            <li><a href="https://fmcg.am-internationalgroup.com">AM FMCG &amp; Commodities</a></li>
+            <li><a href="https://manpower.am-internationalgroup.com">AM Manpower</a></li>
+            <li><a href="https://logistics.am-internationalgroup.com">AM Logistics</a></li>
+            <li><a href="https://investments.am-internationalgroup.com">AM Investments</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="footer-contact">
+            <li><span>Email</span><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></li>
+            <li><span>Telephone</span><a href="tel:+447943146345">+44 7943 146345</a></li>
+            <li><span>Group</span><a href="https://am-internationalgroup.com">am-internationalgroup.com</a></li>
+            <li><span>Address</span>Hawkins Road, London UK NW10 9DF</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> AM International Group. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="https://am-internationalgroup.com/privacy.html">Privacy Policy</a>
+          <a href="https://am-internationalgroup.com/terms.html">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
