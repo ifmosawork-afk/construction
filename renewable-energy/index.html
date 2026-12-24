@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Renewable Energy | Somalia Wind &amp; Solar — Homes, Commercial &amp; Utility-Scale | AM Construction</title>
+  <meta name="description" content="Somalia has the highest onshore wind potential in Africa — 30,000 to 45,000 MW — and 5–7 kWh/m² of daily sunshine. AM Construction delivers wind and solar systems for homes, commercial buildings and utility-scale projects.">
+  <link rel="canonical" href="https://construction.am-internationalgroup.com/renewable-energy">
+  <meta name="theme-color" content="#0e0e10">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AM Construction">
+  <meta property="og:title" content="Renewable Energy | Somalia Wind &amp; Solar">
+  <meta property="og:description" content="Somalia has the highest onshore wind potential in Africa and 5–7 kWh/m² of daily sunshine. We deliver wind and solar for homes, commercial buildings and utility-scale projects.">
+  <meta property="og:url" content="https://construction.am-internationalgroup.com/renewable-energy">
+  <meta property="og:image" content="https://construction.am-internationalgroup.com/construction-logo.webp">
+  <meta property="og:image:alt" content="AM Construction logo">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Renewable Energy | Somalia Wind &amp; Solar">
+  <meta name="twitter:description" content="Somalia's wind and solar potential — and the systems we build to capture it.">
+  <meta name="twitter:image" content="https://construction.am-internationalgroup.com/construction-logo.webp">
+
+  <link rel="icon" type="image/webp" href="/construction-logo.webp">
+  <link rel="apple-touch-icon" href="/construction-logo.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap">
+
+  <link rel="stylesheet" href="https://am-internationalgroup.com/style.css">
+
+  <style>
+    /* ============ RENEWABLE ENERGY PAGE ============ */
+
+    .about-grid--flip {
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    }
+    .about-grid--flip .about-media { order: 2; }
+    .about-grid--flip .about-copy { order: 1; }
+
+    /* Stat strip */
+    .stat-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      list-style: none;
+      margin: 2.5rem 0 0;
+      padding: 0;
+    }
+    .stat-strip li {
+      background: var(--graphite);
+      padding: 1.5rem 1.3rem;
+    }
+    .stat-value {
+      display: block;
+      font-family: var(--font-display);
+      font-size: clamp(1.8rem, 2.6vw, 2.4rem);
+      line-height: 1;
+      color: var(--silver-light);
+      margin-bottom: 0.45rem;
+    }
+    .stat-label {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      line-height: 1.4;
+    }
+
+    /* Deep-dive list */
+    .deep-list {
+      margin: 1.5rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 1rem;
+    }
+    .deep-list li {
+      position: relative;
+      padding-left: 1.3rem;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+    .deep-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.6em;
+      width: 6px;
+      height: 6px;
+      background: var(--burgundy);
+      transform: rotate(45deg);
+    }
+    .deep-list strong { color: var(--silver-light); font-weight: 500; }
+
+    /* Wind / solar card grids */
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+      list-style: none;
+      margin: 1.5rem 0 0;
+      padding: 0;
+    }
+    .feature-card {
+      padding: 1.8rem 1.5rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--line-strong);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .feature-card:hover {
+      border-color: var(--line-strong);
+      border-top-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .feature-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      line-height: 1.15;
+      margin: 0 0 0.6rem;
+      color: var(--silver-light);
+    }
+    .feature-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Process steps */
+    .step-list {
+      margin: 1.5rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      counter-reset: step;
+    }
+    .step-list li {
+      position: relative;
+      padding: 1.5rem 1.6rem 1.5rem 4.2rem;
+      background: var(--graphite);
+      counter-increment: step;
+      transition: background-color 0.4s var(--ease);
+    }
+    .step-list li:hover { background: var(--graphite-2); }
+    .step-list li::before {
+      content: counter(step, decimal-leading-zero);
+      position: absolute;
+      left: 1.6rem;
+      top: 1.4rem;
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      line-height: 1;
+      color: var(--burgundy);
+      filter: brightness(1.6);
+    }
+    .step-list h3 {
+      font-size: 1.15rem;
+      font-weight: 500;
+      color: var(--silver-light);
+      margin: 0 0 0.35rem;
+      line-height: 1.2;
+    }
+    .step-list p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Callout */
+    .callout {
+      margin: 2rem 0 0;
+      padding: 1.5rem 1.7rem;
+      border-left: 2px solid var(--burgundy);
+      background: rgba(76, 15, 26, 0.22);
+      font-size: 1.02rem;
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .callout strong { color: var(--silver-light); font-weight: 500; }
+
+    /* Sector tags inside cards */
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin: 1rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .tags li {
+      padding: 0.3rem 0.7rem;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--silver);
+      border: 1px solid var(--line);
+      border-radius: 2px;
+    }
+
+    @media (max-width: 1024px) {
+      .about-grid--flip { grid-template-columns: 1fr; }
+      .about-grid--flip .about-media,
+      .about-grid--flip .about-copy { order: initial; }
+      .stat-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 720px) {
+      .stat-strip { grid-template-columns: 1fr; }
+      .feature-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+
+  <link rel="preload" as="image"
+        href="https://images.unsplash.com/photo-1548337138-e87d889cc369?q=80&w=1196&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+        fetchpriority="high">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="https://am-internationalgroup.com/script.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Renewable Energy — Somalia Wind & Solar",
+    "serviceType": "Renewable Energy Installation",
+    "url": "https://construction.am-internationalgroup.com/renewable-energy",
+    "description": "Wind and solar energy systems for homes, commercial buildings and utility-scale projects across Somalia.",
+    "provider": {
+      "@type": "Organization",
+      "name": "AM Construction",
+      "url": "https://construction.am-internationalgroup.com/",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "AM International Group",
+        "url": "https://am-internationalgroup.com/"
+      }
+    },
+    "areaServed": [
+      { "@type": "Country", "name": "Somalia" }
+    ]
+  }
+  </script>
+</head>
+<body class="has-hero renewable-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="AM Construction — home">
+        <img class="brand-mark" src="/construction-logo.webp" width="720" height="851" alt="">
+        <span class="brand-text">
+          <span class="brand-name">AM Construction</span>
+          <span class="brand-sub">Group</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="visually-hidden">Open menu</span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="https://am-internationalgroup.com/" aria-label="AM International Group home">Home</a></li>
+          <li><a class="nav-link" href="/">Construction</a></li>
+          <li><a class="nav-link is-active" href="/renewable-energy" aria-current="page">Renewable Energy</a></li>
+          <li><a class="nav-link" href="#wind">Wind</a></li>
+          <li><a class="nav-link" href="#solar">Solar</a></li>
+          <li class="nav-cta">
+            <a class="btn btn-outline btn-sm" href="#contact">Request a Quote</a>
+          </li>
+        </ul>
+
+        <div class="nav-panel-footer">
+          <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+          <a href="tel:+447943146345">+44 7943 146345</a>
+        </div>
+      </nav>
+
+      <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1548337138-e87d889cc369?q=80&w=1196&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+             width="1600" height="900" alt="" fetchpriority="high">
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">AM Construction &middot; Renewable Energy Division</p>
+          <h1 id="hero-title" class="hero-title">
+            <span class="line">Somalia's Wind.</span>
+            <span class="line line-accent">Somalia's Sun.</span>
+            <span class="line">Power for Everyone.</span>
+          </h1>
+          <p class="hero-lead">Somalia has the highest onshore wind potential of any African nation &mdash; an estimated 30,000 to 45,000 MW &mdash; and 5 to 7 kWh/m² of sunshine every single day. We build the systems that turn that into power for homes, commercial buildings and entire communities.</p>
+          <div class="hero-actions">
+            <a class="btn btn-silver" href="#wind">Explore Wind</a>
+            <a class="btn btn-outline" href="#contact">Request a Quote</a>
+          </div>
+        </div>
+
+        <figure class="hero-emblem">
+          <div class="emblem-frame">
+            <img src="/construction-logo.webp" width="720" height="851" alt="AM Construction logo">
+          </div>
+          <figcaption>Wind &middot; Solar &middot; Storage</figcaption>
+        </figure>
+      </div>
+
+      <a class="hero-scroll" href="#vision" aria-label="Scroll to Our Vision">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- Sector band -->
+    <div class="sector-band" aria-hidden="true">
+      <div class="sector-track">
+        <span>Wind</span><span>Solar</span><span>Battery Storage</span><span>Hybrid Systems</span><span>Homes</span><span>Commercial Buildings</span><span>Utility-Scale</span><span>Off-Grid</span><span>Mini-Grids</span><span>Rooftop Solar</span>
+        <span>Wind</span><span>Solar</span><span>Battery Storage</span><span>Hybrid Systems</span><span>Homes</span><span>Commercial Buildings</span><span>Utility-Scale</span><span>Off-Grid</span><span>Mini-Grids</span><span>Rooftop Solar</span>
+      </div>
+    </div>
+
+    <!-- ============ VISION ============ -->
+    <section class="section about" id="vision" aria-labelledby="vision-title">
+      <div class="container about-grid">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1587168173357-99c7e95fb5cd?q=80&w=1075&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="Renewable energy landscape with wind and solar">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Our vision</span>
+            <span class="plate-number">100%</span>
+            <span class="plate-label">Clean power for Somalia</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">01</span> Our Vision for Green Energy</p>
+          <h2 id="vision-title" class="section-title">A country that runs on <em>its own wind and sun</em>.</h2>
+          <p class="lead">Somalia is one of the most suitable countries in the world to harness renewable energy from wind and solar. We are building the infrastructure to actually capture it &mdash; starting with the coast, the mountains, and every rooftop that can carry a panel.</p>
+          <p>Right now, most of Somalia's electricity comes from privately operated diesel generators. That means power is expensive &mdash; among the highest tariffs in the region, close to <strong>USD 1 per kilowatt-hour</strong> &mdash; and unreliable. Meanwhile, the country is sitting on an estimated <strong>30,000 to 45,000 MW</strong> of untapped onshore wind potential, the highest on the continent, and more than <strong>3,000 hours of sunshine every year</strong>.</p>
+          <p>The national target is <strong>50% renewable energy by 2028</strong>. Our job is to make that happen &mdash; project by project, rooftop by rooftop, turbine by turbine.</p>
+
+          <ul class="pillars" aria-label="What we deliver">
+            <li>Wind</li>
+            <li>Solar</li>
+            <li>Storage</li>
+            <li>Hybrid</li>
+            <li>Installation</li>
+          </ul>
+
+          <div class="about-contact">
+            <p class="about-contact-label">Speak with the energy team</p>
+            <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+            <a href="tel:+447943146345">+44 7943 146345</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ THE NUMBERS ============ -->
+    <section class="section divisions" id="numbers" aria-labelledby="numbers-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">02</span> The Resource</p>
+          <h2 id="numbers-title" class="section-title">The numbers behind <em>the opportunity</em>.</h2>
+          <p class="section-intro">Somalia is not short of energy. It is short of infrastructure to capture it. These are the figures that define the market.</p>
+        </header>
+
+        <ul class="stat-strip" data-reveal>
+          <li>
+            <span class="stat-value">30–45 GW</span>
+            <span class="stat-label">Estimated onshore wind potential — highest in Africa</span>
+          </li>
+          <li>
+            <span class="stat-value">5–7 kWh/m²</span>
+            <span class="stat-label">Average daily solar irradiation</span>
+          </li>
+          <li>
+            <span class="stat-value">3,000+</span>
+            <span class="stat-label">Hours of sunshine every year</span>
+          </li>
+          <li>
+            <span class="stat-value">~$1/kWh</span>
+            <span class="stat-label">Current electricity tariff — among the highest in the region</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ WIND ============ -->
+    <section class="section about" id="wind" aria-labelledby="wind-title">
+      <div class="container about-grid about-grid--flip">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1587168173357-99c7e95fb5cd?q=80&w=1075&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="Wind energy landscape">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Wind</span>
+            <span class="plate-number">45</span>
+            <span class="plate-label">GW potential</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">03</span> Wind Energy</p>
+          <h2 id="wind-title" class="section-title">The wind that never <em>stops blowing</em>.</h2>
+          <p class="lead">Somalia's coastline runs for over 3,000 kilometres along the Indian Ocean and the Gulf of Aden. The monsoon winds that sweep across it are some of the strongest and most consistent in the world.</p>
+          <p>This is not an occasional breeze. The Somali Jet &mdash; a narrow south-westerly wind that reverses with the summer monsoon &mdash; regularly exceeds 12 m/s over two-day averages. During the summer monsoon, wind speeds near Somalia have been measured as high as 14 to 15 m/s. Along the coast of Puntland and Galmudug, the wind blows hard and steady through the season.</p>
+          <p>And crucially, the wind peaks during the <strong>June to August</strong> Southwest Monsoon &mdash; exactly when solar irradiation is at its lowest. That seasonal complementarity is what makes a hybrid wind-plus-solar system so effective in Somalia.</p>
+
+          <ul class="deep-list">
+            <li><strong>Coastal corridor</strong> &mdash; The strongest winds in Somalia run along the entire coast. Puntland, Galmudug and the central regions record consistently high wind speeds, especially during the monsoon seasons.</li>
+            <li><strong>Mountain and elevated regions</strong> &mdash; Wind speed increases with height above ground, and elevated terrain accelerates it further. The Cal Madow mountains in the north and the highland ridges across Somalia are natural turbine sites &mdash; with wind power density at 100m elevation measured at over 300 W/m² in some locations.</li>
+            <li><strong>Year-round resource</strong> &mdash; Annual mean wind speeds exceed 8 m/s in the best locations &mdash; well above the 4 m/s economic threshold. Wind classes 4 to 7 are considered commercially viable, and large parts of Somalia fall into that range.</li>
+            <li><strong>Proven capacity factor</strong> &mdash; Feasibility studies in Somalia have measured wind capacity factors around 32% &mdash; competitive with established wind markets worldwide.</li>
+            <li><strong>Already being harnessed</strong> &mdash; Small wind turbines are already installed in Puntland and Somaliland. We scale that up &mdash; to homes, to commercial buildings, and to community-level generation.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WIND SYSTEMS ============ -->
+    <section class="section divisions" id="wind-systems" aria-labelledby="wind-systems-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-index">04</span> Wind Systems We Deliver</p>
+            <h2 id="wind-systems-title" class="section-title">From a single turbine to a <em>full wind farm</em>.</h2>
+          </div>
+          <p class="section-intro">We design, supply, install and commission wind systems at every scale &mdash; sized to your site, your load, and your budget.</p>
+        </header>
+
+        <ul class="feature-grid" data-reveal>
+
+          <li class="feature-card">
+            <h3>Residential Wind</h3>
+            <p>Small-scale wind turbines for homes, villas and rural properties &mdash; often paired with solar and battery storage so you have power when the wind drops and when the sun sets.</p>
+            <ul class="tags">
+              <li>Homes</li>
+              <li>Villas</li>
+              <li>Off-grid</li>
+            </ul>
+          </li>
+
+          <li class="feature-card">
+            <h3>Commercial &amp; Industrial</h3>
+            <p>Medium-scale wind for factories, warehouses, hotels, farms and commercial buildings. Sized to offset a significant portion of your grid or diesel consumption.</p>
+            <ul class="tags">
+              <li>Factories</li>
+              <li>Warehouses</li>
+              <li>Hotels</li>
+            </ul>
+          </li>
+
+          <li class="feature-card">
+            <h3>Community &amp; Mini-Grid</h3>
+            <p>Wind-powered mini-grids for villages, towns and community facilities &mdash; generating local electricity where the national grid does not reach.</p>
+            <ul class="tags">
+              <li>Villages</li>
+              <li>Mini-grids</li>
+              <li>Clinics</li>
+              <li>Schools</li>
+            </ul>
+          </li>
+
+          <li class="feature-card">
+            <h3>Hybrid Wind + Solar</h3>
+            <p>The best of both. Wind peaks in the monsoon when solar is weakest; solar peaks in the dry season when wind is low. Together they deliver the most consistent renewable output available in Somalia.</p>
+            <ul class="tags">
+              <li>Wind + Solar</li>
+              <li>Battery</li>
+              <li>Diesel Backup</li>
+            </ul>
+          </li>
+
+          <li class="feature-card">
+            <h3>Battery Storage</h3>
+            <p>Lithium-ion battery banks to store excess generation and dispatch it when you need it &mdash; cutting diesel use, stabilising supply, and reducing your energy cost per kWh.</p>
+            <ul class="tags">
+              <li>Lithium-ion</li>
+              <li>Off-peak</li>
+              <li>Backup</li>
+            </ul>
+          </li>
+
+          <li class="feature-card">
+            <h3>Utility-Scale Wind</h3>
+            <p>Multi-megawatt wind farms and grid-connected generation for IPPs, utilities and large industrial off-takers &mdash; including site assessment, EIA support, and grid interconnection planning.</p>
+            <ul class="tags">
+              <li>MW-scale</li>
+              <li>Grid-tied</li>
+              <li>IPP</li>
+            </ul>
+          </li>
+
+        </ul>
+
+        <div class="callout" data-reveal>
+          <strong>Why wind + solar together?</strong> Wind generation in Somalia peaks during the June&ndash;August Southwest Monsoon &mdash; the exact months when solar irradiation is at its lowest. Solar peaks during the dry seasons when wind is calmer. A hybrid system smooths out the seasonal variation and delivers a far more consistent year-round supply than either technology alone.
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SOLAR ============ -->
+    <section class="section about" id="solar" aria-labelledby="solar-title">
+      <div class="container about-grid">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1668097613572-40b7c11c8727?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="Solar panel installation on a building">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Solar</span>
+            <span class="plate-number">3,000</span>
+            <span class="plate-label">Hours of sun per year</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">05</span> Solar Panel Installation</p>
+          <h2 id="solar-title" class="section-title">Solar for <em>homes</em> and <em>commercial buildings</em>.</h2>
+          <p class="lead">Somalia receives 5 to 7 kWh per square metre of solar irradiation every day &mdash; and over 3,000 hours of sunshine every year. That is one of the strongest solar resources in Africa, and it is available to almost every rooftop in the country.</p>
+          <p>We design, supply, install and commission solar panel systems for homes and commercial buildings &mdash; from a single rooftop array to a full hybrid system with battery storage. Every system is sized to your actual consumption, your roof, and your budget.</p>
+          <p>Solar is now the cheapest electricity in history. In a country where grid power costs close to USD 1 per kilowatt-hour, a well-sized rooftop system can pay for itself in a few years &mdash; and then keep producing for decades.</p>
+
+          <ul class="deep-list">
+            <li><strong>Homes</strong> &mdash; Rooftop solar for houses, villas and apartments. Enough to power lighting, appliances, cooling and water pumping &mdash; with battery storage so you have power at night.</li>
+            <li><strong>Commercial buildings</strong> &mdash; Larger arrays for offices, shops, warehouses, hotels, restaurants and factories. Sized to cut your monthly electricity bill significantly.</li>
+            <li><strong>Hybrid solar + storage</strong> &mdash; Combine solar panels with a lithium-ion battery bank so excess daytime generation is stored and used at night or during outages.</li>
+            <li><strong>Solar + diesel hybrid</strong> &mdash; Keep your existing diesel generator as backup, but run it far less. Solar carries the daytime load; the generator only kicks in when needed.</li>
+            <li><strong>Off-grid systems</strong> &mdash; For sites with no reliable grid connection: solar plus battery delivers power independently, day and night.</li>
+            <li><strong>Solar water pumping</strong> &mdash; Solar-powered boreholes and irrigation pumps for farms, communities and commercial operations.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHY SOLAR ============ -->
+    <section class="section divisions" id="why-solar" aria-labelledby="why-solar-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-index">06</span> Why Solar</p>
+            <h2 id="why-solar-title" class="section-title">Why solar is the <em>right choice</em> for Somalia.</h2>
+          </div>
+          <p class="section-intro">Solar is not just cleaner than diesel. In Somalia, it is cheaper, more reliable, faster to deploy, and it works almost everywhere.</p>
+        </header>
+
+        <ul class="feature-grid" data-reveal>
+
+          <li class="feature-card">
+            <h3>Cheapest electricity</h3>
+            <p>Solar has no fuel cost. Once installed, the marginal cost of every kilowatt-hour is effectively zero &mdash; against diesel at close to USD 1/kWh.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>No fuel, no logistics</h3>
+            <p>Diesel needs to be bought, delivered, stored and guarded. Solar needs none of that. It just sits on the roof and produces.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Fast to deploy</h3>
+            <p>A rooftop system can be designed, installed and commissioned in days or weeks &mdash; not years. No grid connection is required.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Silent and clean</h3>
+            <p>No noise, no fumes, no emissions. Solar works quietly on your roof with no moving parts and minimal maintenance.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>25+ year lifespan</h3>
+            <p>Solar panels are typically warranted for 25 years of production. After payback, you get years of essentially free electricity.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Scalable</h3>
+            <p>Start with a small array and add more panels, more battery, or a wind turbine later. The system grows with your needs and your budget.</p>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section about" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">07</span> How We Deliver</p>
+          <h2 id="process-title" class="section-title">From site assessment to <em>commissioning</em>.</h2>
+          <p class="section-intro">Every system &mdash; whether it is a single rooftop or a multi-megawatt wind farm &mdash; follows the same disciplined process.</p>
+        </header>
+
+        <ol class="step-list" data-reveal>
+          <li>
+            <h3>Site Assessment</h3>
+            <p>We assess your site: roof orientation and structural integrity for solar; wind speeds, terrain and turbulence for wind. We review your energy consumption, your current supply, and your goals.</p>
+          </li>
+          <li>
+            <h3>System Design &amp; Sizing</h3>
+            <p>We design a system sized to your actual load &mdash; not over-specified and not under-powered. You receive a clear proposal with equipment specifications, expected generation, and payback estimate.</p>
+          </li>
+          <li>
+            <h3>Supply &amp; Procurement</h3>
+            <p>We source tier-one equipment &mdash; panels, inverters, turbines, batteries &mdash; from established manufacturers, backed by warranties and after-sales support.</p>
+          </li>
+          <li>
+            <h3>Installation &amp; Commissioning</h3>
+            <p>Our installation teams mount, wire, connect and commission the system on site. We test every component, verify output, and hand over a fully working system.</p>
+          </li>
+          <li>
+            <h3>Monitoring &amp; Maintenance</h3>
+            <p>We provide monitoring, scheduled maintenance, and after-sales support &mdash; so your system keeps producing at peak efficiency for its full lifetime.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CTA BAND ============ -->
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container cta-inner">
+        <div>
+          <h2 id="cta-title">Ready to power your home or business with renewables?</h2>
+          <p>Tell us about your site, your energy needs, and your goals &mdash; we will come back with a system design and a quote.</p>
+        </div>
+        <a class="btn btn-silver" href="#contact">Request a Quote</a>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">08</span> Request a Quote</p>
+          <h2 id="contact-title" class="section-title">Let's Power Something Together.</h2>
+          <p class="lead">Send us your location, your energy needs, and the type of system you are interested in &mdash; and we will come back with a system design, expected output, and a quote.</p>
+
+          <dl class="contact-details">
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></dd>
+            </div>
+            <div>
+              <dt>Telephone</dt>
+              <dd><a href="tel:+447943146345">+44 7943 146345</a></dd>
+            </div>
+            <div>
+              <dt>Address</dt>
+              <dd>Hawkins Road, London UK NW10 9DF</dd>
+            </div>
+            <div>
+              <dt>System</dt>
+              <dd>Select the relevant system type in the form and we will route your enquiry to the right team.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="form-panel" data-reveal>
+          <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="7583fe1c-b44f-4757-bfa0-e66166a07b3f">
+            <input type="hidden" name="from_name" value="AM Construction — Renewable Energy">
+            <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-name" type="text" name="name" placeholder="Full Name" autocomplete="name" required aria-describedby="f-name-error">
+                <p class="field-error" id="f-name-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-company">Company Name</label>
+                <input id="f-company" type="text" name="company" placeholder="Company Name" autocomplete="organization">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-email">Email Address <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-email" type="email" name="email" placeholder="Email Address" autocomplete="email" required aria-describedby="f-email-error">
+                <p class="field-error" id="f-email-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-phone">Phone Number <span class="optional">(optional)</span></label>
+                <input id="f-phone" type="tel" name="phone" placeholder="Phone Number" autocomplete="tel" aria-describedby="f-phone-error">
+                <p class="field-error" id="f-phone-error"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-subject">System / Enquiry Type <span class="req" aria-hidden="true">*</span></label>
+              <div class="select-wrap">
+                <select id="f-subject" name="subject" required aria-describedby="f-subject-error">
+                  <option value="">Select Enquiry Type</option>
+                  <option value="Solar — Residential">Solar — Residential (Home)</option>
+                  <option value="Solar — Commercial">Solar — Commercial Building</option>
+                  <option value="Wind — Residential">Wind — Residential</option>
+                  <option value="Wind — Commercial">Wind — Commercial / Industrial</option>
+                  <option value="Wind — Community Mini-Grid">Wind — Community / Mini-Grid</option>
+                  <option value="Hybrid Wind + Solar">Hybrid Wind + Solar</option>
+                  <option value="Battery Storage">Battery Storage</option>
+                  <option value="Solar Water Pumping">Solar Water Pumping</option>
+                  <option value="Utility-Scale Project">Utility-Scale Project</option>
+                  <option value="General Renewable Energy Enquiry">General Renewable Energy Enquiry</option>
+                </select>
+              </div>
+              <p class="field-error" id="f-subject-error"></p>
+            </div>
+
+            <div class="field">
+              <label for="f-message">Project Details <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="f-message" name="message" rows="5" placeholder="Tell us your location, energy needs, and the type of system you are interested in" required aria-describedby="f-message-error"></textarea>
+              <p class="field-error" id="f-message-error"></p>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-silver btn-submit">
+                <span class="btn-label">Submit Enquiry</span>
+                <span class="btn-spinner" aria-hidden="true"></span>
+              </button>
+              <p class="form-note">Fields marked <span class="req">*</span> are required.</p>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+
+          <div class="form-success" id="form-success" hidden tabindex="-1">
+            <span class="success-mark" aria-hidden="true"></span>
+            <h3>Thank you. Your enquiry has been received.</h3>
+            <p>A member of the AM Construction renewable energy team will be in touch with you shortly.</p>
+            <button type="button" class="btn btn-outline" id="form-reset">Send another enquiry</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="/" aria-label="AM Construction — home">
+            <img class="brand-mark" src="/construction-logo.webp" width="720" height="851" alt="">
+            <span class="brand-text">
+              <span class="brand-name">AM Construction</span>
+              <span class="brand-sub">Group</span>
+            </span>
+          </a>
+          <p>AM Construction delivers commercial and residential buildings, solar and wind energy installations, excavation works and urban development. A division of AM International Group.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Renewable Energy</h3>
+          <ul>
+            <li><a href="#vision">Our Vision</a></li>
+            <li><a href="#wind">Wind Energy</a></li>
+            <li><a href="#solar">Solar Installation</a></li>
+            <li><a href="#why-solar">Why Solar</a></li>
+            <li><a href="#process">How We Deliver</a></li>
+            <li><a href="#contact">Request a Quote</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Group Divisions</h3>
+          <ul>
+            <li><a href="https://marketing.am-internationalgroup.com">AM Marketing</a></li>
+            <li><a href="https://tourism.am-internationalgroup.com">AM Tourism</a></li>
+            <li><a href="https://properties.am-internationalgroup.com">AM Properties</a></li>
+            <li><a href="https://fmcg.am-internationalgroup.com">AM FMCG &amp; Commodities</a></li>
+            <li><a href="https://manpower.am-internationalgroup.com">AM Manpower</a></li>
+            <li><a href="https://logistics.am-internationalgroup.com">AM Logistics</a></li>
+            <li><a href="https://investments.am-internationalgroup.com">AM Investments</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="footer-contact">
+            <li><span>Email</span><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></li>
+            <li><span>Telephone</span><a href="tel:+447943146345">+44 7943 146345</a></li>
+            <li><span>Group</span><a href="https://am-internationalgroup.com">am-internationalgroup.com</a></li>
+            <li><span>Address</span>Hawkins Road, London UK NW10 9DF</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> AM International Group. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="https://am-internationalgroup.com/privacy.html">Privacy Policy</a>
+          <a href="https://am-internationalgroup.com/terms.html">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
